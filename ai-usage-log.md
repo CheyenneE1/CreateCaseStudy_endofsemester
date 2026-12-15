@@ -23,6 +23,38 @@ Running record of AI tool usage for the ITEC-617 individual assignment, "Use Age
 - **Confirmed David Guggina as protagonist.**
 - **Ran setup-case (Quickstart Step 5).** Claude wrote case-config.yaml, PROJECT_CONTEXT.md and the date in verification-debt.yaml. Per the assignment PDF, documents.required is set to additional_sources, main_case and supplement only (Teaching Note optional), and word-count targets follow the assignment ranges: Main Case 2,500 (range 1,500 to 3,000), Supplement 1,200 (500 to 1,500), Additional Sources 4,000 (3,000 to 5,000). These override the starter kit defaults. Course: ITEC-617, Kogod, Fall 2026. Session length: 80 minutes (default).
 
+- **Committed and pushed** the setup as commit f80fdd0 ("Configure Walmart/Symbotic case and start AI usage log"). Claude made the local commit; I pushed it with GitHub Desktop. Claude confirmed GitHub's main branch matched the local commit.
+
+### Where AI helped / where I intervened
+
+- **Helped:** Claude compared my local starter kit files with the current GitHub versions and found that the two quickstarts and STARTER_PROMPT.md in my repo were outdated. I would not have noticed this on my own.
+- **Helped:** Claude scouted three Walmart initiatives and two candidate protagonists with links, which made the choice quick.
+- **Verified / intervened:** Claude's search summaries mixed up some dates, and it flagged this itself. The $6B and 25-distribution-center figures and the WSJ report are not yet confirmed from primary sources.
+- **Decisions:** I made the final calls on company, initiative and protagonist. For the initiative and protagonist I went with Claude's recommendations after reviewing the alternatives.
+
+### Closing entry (Session 1)
+
+**Completed:** Read the assignment instructions, chose company (Walmart), initiative (Symbotic supply chain automation) and protagonist (David Guggina), configured the case (Quickstart Step 5), and pushed the first commit.
+**Next:** Read READING_A_CASE.md (Step 2.1), then gather and register sources (Step 2.2, Quickstart Step 6).
+
+---
+
+## Session 2: 2026-12-15, 6:43 PM ET (Claude Code)
+
+**Where we left off:** The case is configured as Walmart's supply chain automation with Symbotic, with David Guggina as protagonist, and the setup commit (f80fdd0) is pushed to GitHub.
+
+**Plan for today:** Read READING_A_CASE.md (Step 2.1), then gather sources into sources/ (executive interviews, financial data, news, industry reports), register them in the Source Registry, and get a green/yellow/red readiness assessment (Step 2.2, Quickstart Step 6).
+
+**Key prompt used:** the running-log prompt from the assignment (Quickstart Step 4), pasted at the start of this session.
+
+### Actions
+
+- Opened this session entry.
+- **Gave Claude my first two sources** (prompt: "help me create my case study using the sources I have chosen below"): a DigitalDefynd article on five ways Walmart uses AI and a Forbes contributor piece on Walmart's OpenAI partnership. Claude read both, saved notes to sources/, and registered them. Claude pointed out that neither is about the Symbotic initiative we chose. It also flagged that the DigitalDefynd page has no author, date, citations or specific figures, so it is not citable for facts, and that the Forbes piece is a contributor opinion post with several unsourced figures and one speculative claim (that Walmart will share customer data with OpenAI).
+- **Gave Claude two Symbotic sources instead:** the Symbotic press release on the expanded agreement (Oct 29, 2026) and a Supply Chain Digital article (Nov 6, 2026). Claude saved the press release in full (T1, company source) and notes on the article (T2), and registered both.
+- **Verification catch:** the Supply Chain Digital article's subtitle says the deal covers 42 distribution centers, but its body and the press release say 25. It also says "North America" where the press release says "U.S.", and adds figures not in the press release ($125M development commitment, board observer rights) that need checking in Symbotic's SEC filings.
+- **Ran the source assessment** (Quickstart Step 6). Result: **RED**. Only 2 on-topic sources; no interview with the protagonist, no financial filing, and only one independent publication. The PDF requires at least 6 substantive sources, so at least 4 more are needed. Report saved as assess-sources-2026-12-15.log.
+
 ### Where AI helped / where I intervened
 
 - *(to be filled in as we work)*

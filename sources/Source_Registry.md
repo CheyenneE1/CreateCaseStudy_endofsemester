@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 0 | Partial text, search-derived, or paywalled |
-| T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **0** | |
+| T1 — Primary | 1 | Full-text source in `sources/` folder |
+| T2 — Partial | 2 | Partial text, search-derived, or paywalled |
+| T3 — Referenced | 1 | Cited but not in repo; unverified |
+| **Total** | **4** | (2 on the Symbotic topic; 2 off-topic background) |
 
 ### Tier Definitions
 
@@ -67,6 +67,9 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publication | Author | Independence | Key Content |
 |---|--------|------|------|-------------|--------|--------------|-------------|
+| N2 | [Walmart and Symbotic Expand Commercial Agreement to Support Supply Chain Transformation](https://www.symbotic.com/news/walmart-and-symbotic-expand-commercial-agreement-to-support-supply-chain-transformation/) (full text: `news/2026-10-29_Symbotic-PR_Walmart-expanded-agreement.md`) | T1 | 2026-10-29 | Symbotic press release (joint with Walmart) | Symbotic Inc. | COMPANY (Symbotic and Walmart) | Expanded agreement: 25 U.S. RDCs, initial commitment of about $6B over several years, BreakPack and SymMicro. Quotes from Rick Cohen (Symbotic CEO) and Rob Montgomery (Walmart EVP, U.S. Supply Chain Ops). VERBATIM. |
+| N3 | [Walmart Expands Symbotic Automation Use In Ecommerce Sites](https://supplychaindigital.com/news/walmart-expands-symbotic-ai-robotics-use-in-e-commerce-sites) (notes: `news/2026-11-06_SupplyChainDigital_Edstrom_Walmart-expands-Symbotic.md`) | T2 | 2026-11-06 | Supply Chain Digital (trade press) | Nick Edstrom | INDEPENDENT (trade press; quotes reused from N2) | Adds $125M development commitment, board observer rights at >50% revenue, Jan 2025 ASR sale to Symbotic, 42-DC 2030 target, cellumation acquisition. **Subtitle says 42 DCs, body says 25** (internal contradiction). New figures need SEC confirmation. |
+| N1 | **(Off-topic: Walmart AI and OpenAI, not Symbotic)** [What Does Walmart's Partnership With OpenAI Mean For Retail](https://www.forbes.com/sites/arafatkabir/2025/10/22/what-does-walmarts-partnership-with-openai-mean-for-retail/) (notes: `news/2025-10-22_Forbes_Kabir_Walmart-OpenAI-partnership.md`) | T2 | 2025-10-22 | Forbes (contributor post) | Arafat Kabir | INDEPENDENT (opinion/analysis by a contributor, not staff reporting) | Walmart and OpenAI ChatGPT shopping partnership; analyst quotes (Mizuho's David Bellinger, Optimal Advisory's David Schick); data-sharing tension (author's speculation); associate AI training. Several figures unsourced. Not about Symbotic. |
 
 ---
 
@@ -81,6 +84,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Type | Independence | URL/File | Key Content |
 |---|--------|------|------|------|--------------|----------|-------------|
+| O1 | **(Off-topic background)** 5 Ways Walmart is using AI [Case Studies] [2026] | T3 | Undated | Blog explainer (no author, no citations) | INTERESTED (DigitalDefynd sells online courses; page links to its course listings) | [digitaldefynd.com](https://digitaldefynd.com/IQ/walmart-using-ai-case-studies/); notes: `reports/DigitalDefynd_5-Ways-Walmart-is-using-AI.md` | Generic overview of five Walmart AI uses (forecasting, shelf vision, routing, recommendations, pricing). No figures, names, dates or sources. Background only; not citable for facts. Not about Symbotic. |
 
 ---
 
@@ -102,4 +106,4 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ---
 
-*Updated by `/add-sources`. Last updated: not yet.*
+*Updated by `/add-sources`. Last updated: 2026-12-15.*

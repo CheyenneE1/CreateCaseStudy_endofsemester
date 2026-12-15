@@ -1,0 +1,95 @@
+# Source Assessment Report
+
+Generated: 2026-12-15
+Case: Walmart Inc. — Automating Walmart's Distribution Network with Symbotic
+Assessed by: Claude (Claude Code). The same session registered the sources.
+
+## Source Tier Breakdown
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (in repo) | 1 | N2 Symbotic/Walmart press release (Oct 29, 2026) |
+| T2 — Partial | 2 | N3 Supply Chain Digital (Nov 6, 2026); N1 Forbes contributor (Oct 22, 2025, off-topic) |
+| T3 — Referenced only | 1 | O1 DigitalDefynd (undated, off-topic, not citable) |
+| **Total** | **4** | 2 on topic |
+
+## Source Type Distribution (on-topic sources only)
+
+| Type | Count | T1 | T2 | T3 |
+|------|-------|----|----|----|
+| Primary Interviews | 0 | 0 | 0 | 0 |
+| Financial Documents | 0 | 0 | 0 | 0 |
+| News Coverage | 2 | 1 (press release) | 1 | 0 |
+| Industry Reports | 0 | 0 | 0 | 0 |
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Summary |
+|-----------|-------|------|---------|
+| Depth | 1/5 | RED | No words from the protagonist (David Guggina). Only executive quotes are two press-release lines. |
+| Breadth | 1/5 | RED | One event (Oct 2026 deal) seen through a press release and a trade write-up of it. No financials, interviews, analyst or industry views, or history 2017 to 2025. |
+| Reliability | 2/5 | RED | One verbatim company source. The trade article contradicts itself (25 vs. 42 DCs) and adds unsourced figures. |
+| Completeness | 1/5 | RED | Not enough for any of the three documents yet. |
+| **Overall** | **1.25/5** | **RED** | |
+
+## Source Integrity
+
+| Source | Tier | Independence | Specific interest | Processing |
+|--------|------|--------------|-------------------|------------|
+| N2 Symbotic press release | T1 | COMPANY | Issued by Symbotic, quotes Walmart; both are parties to the deal | VERBATIM |
+| N3 Supply Chain Digital | T2 | INDEPENDENT | Trade press; quotes reused from N2 | VERBATIM (excerpts) |
+| N1 Forbes contributor (off-topic) | T2 | INDEPENDENT | Contributor opinion piece | VERBATIM (excerpts) |
+| O1 DigitalDefynd (off-topic) | T3 | INTERESTED | Course marketplace; no author, date or citations | n/a |
+
+- On-topic independent sources: 1 of 2. **independent_share = 50%**, cap: none. (Small base, so this ratio means little.)
+- Sources that cannot support verbatim quotation: none so far.
+- **Integrity flag:** N3's subtitle says 42 DCs while its body says 25. N3's new figures ($125M development deal, board observers) are not in N2 and need SEC confirmation.
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| T1 primary with protagonist voice | NOT MET | Nothing from David Guggina yet |
+| T1 financial source | NOT MET | No Walmart 10-K, earnings call, or Symbotic SEC filing |
+| 2+ news/industry from different pubs | NOT MET | Only one independent publication (N3); N2 is a press release |
+| Assignment PDF: at least 6 substantive, credible sources | NOT MET | 2 on-topic, of which 1 is company PR |
+
+## Bias Check
+
+- Company-generated: 1 of 2 on-topic (50%). N3 mostly repeats N2, so effectively about 80 to 90% of the content is the companies' own framing.
+- **Bias risk:** HIGH
+- Missing perspectives: protagonist, critics (e.g., WSJ report on rollout difficulties), investors/analysts, associates/labor, competitors (Amazon, Target), Symbotic's dependence on Walmart.
+
+## Strengths
+
+- N2 is an authoritative, dated, verbatim record of the deal terms and two executive quotes.
+- N3 points to several facts that, once confirmed, create real case tension (Walmart's board observer rights, the dependence of Symbotic on Walmart, the Jan 2025 robotics divestiture).
+
+## Gaps and Recommendations
+
+### HIGH PRIORITY (blocking — must fix before writing)
+- **Protagonist voice:** David Guggina interviews, e.g., the Be Epic podcast (University of Arkansas Walton College, 2024), Talk Business "The Supply Side" interviews (2022 on Mobius and automation), Dallas Innovates interview.
+- **Financial data:** Walmart's FY2026 10-K and earnings call (capex, e-commerce profitability, automation commentary); Symbotic's FY2026 10-K and the 8-K for the October 2026 agreement (customer concentration, $6B and $125M terms, observer rights).
+- **Independent news:** the Wall Street Journal report on Walmart's struggles automating DCs; coverage from Reuters, Bloomberg, CNBC or Supply Chain Dive.
+- **Industry context:** a McKinsey, Gartner, or MHI industry report on warehouse automation; ABI Research note on retail warehouse automation.
+
+### MEDIUM PRIORITY
+- Walmart's own announcements: July 2021 "Chain reaction" post, May 2022 expansion to all 42 RDCs, January 2025 ASR sale to Symbotic.
+- Walmart investor community meeting materials on supply chain automation targets (share of stores served by automated DCs, unit cost reductions).
+
+### NICE TO HAVE
+- Labor perspective on automation at Walmart DCs.
+- Competitor comparison (Amazon Robotics, Target).
+
+## Go / No-Go Recommendation
+
+**RED: Need more sources first.**
+
+Two on-topic sources, one of them a press release, cannot support the three required documents. The PDF requires at least 6 substantive, credible sources, so **at least 4 more** are needed, and in practice 8 to 12 are advisable to cover the protagonist, the financials and independent views. The two Walmart AI sources (Forbes, DigitalDefynd) are about a different initiative; the Forbes piece could add analyst perspective in the Technical Supplement, but DigitalDefynd should not be cited for any fact.
+
+## Suggested Next Steps
+
+1. Add a Guggina interview (Be Epic podcast episode 272 or Talk Business 2022) to `sources/transcripts/`.
+2. Add Symbotic's 8-K for the Oct 2026 agreement and Walmart's latest 10-K to `sources/financial/`.
+3. Add the WSJ report on Walmart's DC automation struggles (or other independent coverage) to `sources/news/`.
+4. Add one industry report on warehouse automation to `sources/reports/`.
