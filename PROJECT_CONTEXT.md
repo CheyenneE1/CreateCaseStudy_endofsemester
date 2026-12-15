@@ -1,82 +1,53 @@
 # Project Context
 
-Quick reference for session continuity. Auto-maintained by skills — you do not need to edit this manually.
+Quick reference for session continuity. Auto-maintained by skills. You do not need to edit this manually.
 
 ## Project Overview
 
-**Repository**: Agentic AI Case Study Development Starter Kit
-**Type**: GitHub template repository
-**Version**: 4.5.0
-**Course**: ITEC-617, American University Kogod School of Business, Spring 2026
-**Purpose**: Template for developing business school MBA case studies from digital sources using AI tools
+**Case Study**: Walmart: Automating Walmart's Distribution Network with Symbotic
+**Protagonist**: David Guggina, President and CEO, Walmart U.S. (formerly Chief eCommerce Officer; previously led supply chain innovation and automation)
+**Course**: ITEC-617 Information and Technology at Kogod School of Business, American University, Fall 2026
+**Case Type**: business
+**Session Length**: 80 minutes
 
 ## Current Status
 
-**Phase**: Adoption (v4.0.0). Claude Cowork is now the recommended path and document scope is course-configurable, both adopted from a teaching colleague's fork for non-technical students. **The Cowork path has not been field-tested** — one end-to-end run is the next release's first job. The first field test was classified, converted into seeded regression tests (defect-set v3), and released as fixes. Blind compliance testing then showed that only one of the release's two quote fixes had any measurable effect; v3.9.1 withdraws the other claim. The `/verify-all` orchestration change is confirmed effective under the condition that matters. **The incident that motivated the release remains unexplained.**
+**Phase**: Setup Complete. Ready for Source Collection.
 
-**Agentic Tool Paths**:
-- [x] Claude Cowork — **recommended**; reads `AGENTS.md` directly, no setup (untested end-to-end)
-- [x] Claude Code — 20 `/slash-commands` via `.claude/skills/`
-- [x] VS Code + GitHub Copilot — Agent Mode via `.github/copilot-instructions.md`
-- [x] Chat Tools — Starter prompt via `STARTER_PROMPT.md`
-
-**Documents** (template placeholders):
-- [ ] Additional Sources - placeholder
-- [ ] Main Case - placeholder
-- [ ] Supplement - placeholder
-- [ ] Teaching Note - placeholder
+**Documents** (ITEC-617 requires three; the Teaching Note is optional and not graded):
+- [ ] Additional Sources: not started (target 3,000 to 5,000 words)
+- [ ] Main Case: not started (target 1,500 to 3,000 words)
+- [ ] Supplement: not started (target 500 to 1,500 words)
+- Teaching Note: optional, not planned
 
 ## Source Quality
 
-**Source Registry**: Template placeholder (not populated)
-**Tier Breakdown**: T1: 0 | T2: 0 | T3: 0
-**Last Assessment**: N/A (template repo)
-**Assessment Result**: N/A
+**Source Registry**: Not yet populated (run `/add-sources`)
+**Last Assessment**: None
 
 ## Verification Debt
 
 **Open Items**: 0
-**Last Updated**: N/A
 See `verification-debt.yaml` for details.
 
 ## Key Decisions Made
 
-- v3.0.0: Conversation-first, skill-driven architecture with 16 slash commands
-- v3.1.0: Added VS Code + GitHub Copilot as second agentic path (free via GitHub Education)
-- Copilot instructions mirror CLAUDE.md behavioral guidance with skill equivalents table
-- README Step 3 presents three options: Option A (Claude Code), Option B (VS Code + Copilot), Option C (Chat Tools)
-- v3.2.0: Relicensed kit to MIT (produced cases remain author's choice, CC BY-NC default); AGENTS.md is now the canonical instruction file (CLAUDE.md imports it; copilot-instructions.md points to it); verification story promoted to top of README; confidence verdicts added to /verify-quotes; VERIFICATION_PLEDGE, CITATION.cff, CONTRIBUTING added; development log.md + lessons_learned.md + evals/ regression framework introduced
+- Company: Walmart (group project covers Dominion Energy, so no overlap)
+- Initiative: Supply chain automation with Symbotic (regional distribution centers, e-commerce fulfillment)
+- Protagonist: David Guggina
+- Case type: business
+- Session length: 80 minutes
+- Required documents: additional_sources, main_case, supplement (Teaching Note optional per assignment PDF, updated 12/12/2026)
+- Governing instructions: the assignment PDF. Starter kit docs are used in their current GitHub versions.
 
-## Testing History
+## Open Questions
 
-- Rob Silverman (beginner): Chat tool path tested — exposed UX issues fixed in v3.0.0
-- Leif's Moderna case (power-user): Full Claude Code path tested — exposed verification and bias issues fixed in v3.0.0
-- Copilot Agent Mode (v3.1.0): Two tests passed — status check and source assessment both used correct terminology and process model
-
-### Classroom adoption (v3.1.x-era releases)
-
-**The kit has been used in teaching, and this record previously did not say so.**
-Approximately **30 MBA students and 3 faculty** have built cases with it. Students used
-it in both roles the kit supports — authoring their own cases, and critiquing them as
-part of learning to work with AI. **Faculty have taught with the output of at least two
-case developments, successfully.**
-
-Two things follow. First, the pedagogical premise is not speculative: the workflow
-survives contact with a real cohort, and students critiquing their own AI-assisted work
-is an established use rather than an aspiration. Second, this adoption ran on **v3.1.x-era
-releases** — before source integrity (v3.3), the independence cap, the freeze protocol,
-the verification-independence rule, and the halved document lengths. Feedback from those
-users describes an earlier kit, and the newer verification machinery has correspondingly
-*less* classroom evidence behind it than the workflow as a whole.
-
-**Nothing since v3.1.x has been taught.** Keep the two claims distinct: the method is
-classroom-proven; the current verification pipeline is not.
+- Need an interview or talk focused specifically on the Symbotic program
+- Need primary confirmation of the October 2026 expansion terms (about $6B, 25 distribution centers) and the WSJ report on rollout difficulties
 
 ## Next Steps
 
-1. **Explain the original incident.** Three hypotheses tested across four blind agent runs; none reproduces the field verification's PASS. Untested candidates: a long preceding authoring session, a verifier checking documents it authored itself, a real case with no planted defects to find
-2. Convert every field-found defect into a permanent seeded regression test
-3. Size and ship the next version from the ranked findings
-4. Standing backlog: n=2 eval variance run; three grading rubrics; student-facing
-   verification-literacy guide; quoting rules carried into `/write-document`;
-   cross-path parity check; v4.0 front-end generators
+1. Read `READING_A_CASE.md` (required before drafting)
+2. Add source materials to `sources/` folder
+3. Run `/add-sources` to register them
+4. Run `/assess-sources` to evaluate readiness

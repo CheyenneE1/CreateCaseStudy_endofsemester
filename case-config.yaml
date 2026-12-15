@@ -23,17 +23,17 @@
 # -----------------------------------------------------------------------------
 case:
   # Full company name as it appears in formal documents
-  company_name: "Company Name"           # e.g., "CompanyXYZ, Inc."
+  company_name: "Walmart Inc."
 
   # Short name for file naming and casual references
-  company_short: "Company"               # e.g., "CompanyXYZ"
+  company_short: "Walmart"
 
   # Brief description of the case topic
-  topic: "Topic Description"             # e.g., "Enterprise AI Transformation"
+  topic: "Automating Walmart's Distribution Network with Symbotic"
 
   # Primary decision-maker the case follows
-  protagonist_name: "Protagonist Name"   # e.g., "Jane Doe"
-  protagonist_title: "Title"             # e.g., "Chief Operating Officer"
+  protagonist_name: "David Guggina"
+  protagonist_title: "President and CEO, Walmart U.S. (formerly Chief eCommerce Officer; previously led supply chain innovation and automation)"
 
   # Case type: "business" or "public_policy"
   case_type: "business"                  # For public policy cases, set to "public_policy"
@@ -43,13 +43,13 @@ case:
 # -----------------------------------------------------------------------------
 course:
   # Course identifier
-  name: "Course Name"                    # e.g., "ITEC-617"
+  name: "ITEC-617 Information and Technology"
 
   # School or program name
-  institution: "Institution"             # e.g., "Kogod School of Business"
+  institution: "Kogod School of Business, American University"
 
   # When the case will be taught
-  semester: "Semester Year"              # e.g., "Spring 2026"
+  semester: "Fall 2026"
 
 # -----------------------------------------------------------------------------
 # DOCUMENT SETTINGS
@@ -65,7 +65,7 @@ documents:
     - additional_sources
     - main_case
     - supplement
-    - teaching_note
+  # Teaching Note is optional and not graded for ITEC-617 (assignment PDF, updated 12/12/2026).
 
   # Target word counts, in words. At roughly 250 words per page:
   #   main_case          2,000-3,000  ( 8-12 pp.)   default 2,500 (10 pp.)
@@ -86,11 +86,16 @@ documents:
   #
   # Raise them if your authors have the time and the case genuinely needs the room --
   # /setup-case asks, and you can edit these at any point without redoing anything.
+  # ITEC-617 assignment word counts (these govern over the kit defaults above):
+  #   main_case          1,500-3,000
+  #   supplement           500-1,500
+  #   additional_sources 3,000-5,000
+  #   teaching_note      optional, 1,000-1,500 if written
   target_word_counts:
     main_case: 2500
-    supplement: 1500
-    teaching_note: 1500
-    additional_sources: 3000
+    supplement: 1200
+    teaching_note: 1200
+    additional_sources: 4000
 
   # Classroom session length in minutes (typical: 75-90)
   session_length_minutes: 80
