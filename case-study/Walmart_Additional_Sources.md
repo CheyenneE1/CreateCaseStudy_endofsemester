@@ -44,7 +44,7 @@ Symbotic's annual report. Key disclosures: Walmart accounted for about 87% of fi
 **N2. Symbotic Inc. and Walmart Inc., "Walmart and Symbotic Expand Commercial Agreement to Support Supply Chain Transformation," press release, October 29, 2026.**
 https://www.symbotic.com/news/walmart-and-symbotic-expand-commercial-agreement-to-support-supply-chain-transformation/
 Tier T1 · Company · Verbatim.
-The public announcement of the 2026 deal. It is the only source that ties the deal to "25 U.S. regional distribution centers"; the 8-K (F1) does not use that figure. Contains the only on-record statements about the deal from Rob Montgomery (Executive Vice President, Walmart U.S. Supply Chain Operations) and Rick Cohen (Chairman and CEO, Symbotic).
+The public announcement of the 2026 deal. It is the original source of the "25 U.S. regional distribution centers" figure, which N3, N5 and N6 repeat; the 8-K (F1) does not use it. Contains the only on-record statements about the deal from Rob Montgomery (Executive Vice President, Walmart U.S. Supply Chain Operations) and Rick Cohen (Chairman and CEO, Symbotic).
 
 **N4. Joe Metzger, "Chain Reaction: We're Partnering with Symbotic to Bring High-Tech Automation to Our Supply Chain," Walmart corporate news, July 14, 2021.**
 https://corporate.walmart.com/news/2021/07/14/chain-reaction-were-partnering-with-symbotic-to-bring-high-tech-automation-to-our-supply-chain
@@ -66,7 +66,7 @@ The main biographical source on the protagonist: age 40 at his promotion, career
 **P4. Walmart Inc., Q4 fiscal 2026 earnings call, February 19, 2026 (transcript published by The Motley Fool).**
 https://www.fool.com/earnings/call-transcripts/2026/02/19/walmart-wmt-q4-2026-earnings-call-transcript
 Tier T2 · Company (management statements) · **Machine transcript (ASR).**
-Statements from CEO John Furner, CFO John David Rainey and Walmart U.S. CEO David Guggina in his first weeks in the role. Key content: capital expenditure guidance of about 3.5% of sales for fiscal 2027 with automation spending "at the peak"; about 60% of U.S. stores receiving some freight from automated distribution. The transcript misspells Guggina as "Dave Gagina" and mislabels some speakers; Walmart's corrected transcript was not accessible.
+Statements from CEO John Furner, CFO John David Rainey and Walmart U.S. CEO David Guggina in his first weeks in the role. Key content: capital expenditure guidance of about 3.5% of sales for fiscal 2027, with the CFO saying Walmart was "hitting the peak of annual spending levels"; about 60% of U.S. stores receiving some freight from automated distribution. The transcript misspells Guggina as "Dave Gagina" and mislabels some speakers; Walmart's corrected transcript was not accessible.
 
 **P2. Fast Company, "How Walmart is rewriting what retail can be" (video featuring David Guggina), September 16, 2026.**
 https://www.fastcompany.com/video/91608772/how-walmart-is-rewriting-what-retail-can-be
@@ -90,9 +90,11 @@ Tier T2 · Independent (trade press; quotes reused from N2).
 Adds background on the January 2025 robotics divestiture and board observer rights (both since confirmed by F1 and F2). **Error noted:** its subtitle says the deal covers 42 distribution centers while its body says 25.
 
 **N6. James Hickey, "Walmart, Symbotic Expand Automation Capabilities To Distribution Centers," Retail TouchPoints, November 16, 2026.**
+https://www.retailtouchpoints.com/news/walmart-symbotic-expand-automation-capabilities-to-distribution-centers/622084/
 Tier T2 · Near-verbatim rewrite of N2; not counted as an independent source.
 
-**N7. Reuters, "Walmart commits $6 billion to expand Symbotic deal," October 29, 2026 (from URL).**
+**N7. Reuters, "Walmart commits $6 billion to expand Symbotic deal," October 29, 2026 (title taken from the URL).**
+https://www.reuters.com/technology/walmart-commits-6-billion-expand-symbotic-deal-2026-10-29/
 Tier T3 · Not read (blocked by an automated-access check). Not cited.
 
 ### 2.5 Industry and competitor sources
@@ -107,11 +109,15 @@ https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-
 Tier T2 · Company (Walmart's main competitor).
 Amazon's claims about the scale of its in-house robotics: one million robots across more than 300 facilities, robotics since 2012, and an AI model (DeepFleet) that improves robot travel time by 10%.
 
+**R3. MMH Staff, "Robotic picking market to reach $4.6 billion in 2030," Modern Materials Handling, September 8, 2026.**
+https://www.mmh.com/article/robotic_picking_market_to_reach_4.6_billion_in_2030/Technology
+Tier T2 · Independent publication reporting an analyst firm's report (Interact Analysis, "Robotic Picking 2026").
+Robotic picking was a $1.7 billion market in 2025 and 5% of the total warehouse automation market, which implies a total of roughly $34 billion (our arithmetic). It is forecast to reach $4.6 billion, or 10% of the market, by 2030. Used for market size in the Technical Supplement.
 ### 2.6 Background sources not cited in the case
 
-**N1.** Arafat Kabir, "What Does Walmart's Partnership With OpenAI Mean For Retail," Forbes (contributor), October 22, 2025. About Walmart's AI shopping partnership, not supply chain automation. Several figures in it are unsourced.
+**N1.** Arafat Kabir, "What Does Walmart's Partnership With OpenAI Mean For Retail," Forbes (contributor), October 22, 2025. https://www.forbes.com/sites/arafatkabir/2025/10/22/what-does-walmarts-partnership-with-openai-mean-for-retail/ About Walmart's AI shopping partnership, not supply chain automation. Several figures in it are unsourced.
 
-**O1.** "5 Ways Walmart is using AI [Case Studies] [2026]," DigitalDefynd, undated. No author, date or citations; not citable for any fact.
+**O1.** "5 Ways Walmart is using AI [Case Studies] [2026]," DigitalDefynd, undated. https://digitaldefynd.com/IQ/walmart-using-ai-case-studies/ No author, date or citations; not citable for any fact.
 
 ---
 
@@ -169,7 +175,7 @@ Rainey, same call:
 **David Guggina** [transcribed as "Dave Gagina"], President and CEO, Walmart U.S. (P4):
 > "I've been in stores in California, Texas, Florida, visited a distribution center in Florida that is delivering fully palletized loads to all of the over 120 stores that it serves."
 
-Guggina, same answer:
+Guggina, same call:
 > "We're investing with confidence in automation, new stores, remodels, our marketplace, membership, advertising, and all of this."
 
 ### Theme D: Execution problems and the company's response
@@ -245,7 +251,7 @@ Status key: **Confirmed** (stated in a filing or by two independent sources), **
 
 | Data point | Value | Source | Status |
 |---|---|---|---|
-| Walmart FY2027 capex guidance | About 3.5% of sales; automation and remodel spending at peak | P4 (ASR); N5 | Company claim; corroborated by N5 |
+| Walmart FY2027 capex guidance | About 3.5% of sales; automation and remodel spending at peak | P4 (ASR); N5 | Company claim. The 3.5% is from P4 only; N5 corroborates the peak-timing comment |
 | Walmart operating cash flow FY2026 | About $42 billion | P4 (ASR) | Company claim (check official release) |
 | Walmart share repurchase authorization | $30 billion, "our largest to date" | P4 (ASR) | Company claim |
 | Walmart U.S. share of company revenue | 69% | P3 | Reported |
@@ -262,8 +268,9 @@ Status key: **Confirmed** (stated in a filing or by two independent sources), **
 |---|---|---|---|
 | Warehouse automation revenue growth, 2024 | +1% | R1 | Reported (analyst estimate) |
 | Grocery vs. parcel automation, 2024 | Grocery about +20%; parcel about -15% | R1 | Reported |
-| Global order intake growth | +7% (2025); +6% forecast (2026) | R1 | Reported |
+| Global order intake growth | +7% forecast (2025); +6% forecast (2026) | R1 | Reported (analyst forecast) |
 | U.S. order intake growth, 2025 | +12%, of which 6 points from price increases | R1 | Reported |
+| Warehouse automation market size, 2025 | Roughly $34 billion (derived: robotic picking $1.7 billion = 5% of total) | R3 | Reported (derived; our arithmetic) |
 | Amazon robots deployed | 1 million, across 300+ facilities | R2 | Company claim (Amazon) |
 | Amazon DeepFleet | 10% improvement in robot travel time | R2 | Company claim (Amazon) |
 | Amazon workforce upskilled | More than 700,000 since 2019 | R2 | Company claim (Amazon) |

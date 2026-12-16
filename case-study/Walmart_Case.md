@@ -6,13 +6,13 @@
 
 ## A Commitment Made Under Scrutiny
 
-On October 29, 2026, Walmart and the robotics company Symbotic announced that Walmart would commit approximately $6 billion to new automation for its distribution centers. The commitment came on top of two earlier agreements that already covered all 42 of Walmart's regional distribution centers, and the filing made clear that it could not be reduced without both companies' consent [F1, N2].
+On October 29, 2026, Walmart and the robotics company Symbotic announced that Walmart would commit approximately $6 billion to new automation for its distribution centers. The commitment came on top of earlier agreements, including a 2022 agreement that already covered all 42 of Walmart's regional distribution centers, and the filing made clear that it could not be reduced without both companies' consent [F1, N2].
 
-The timing was awkward. Three weeks earlier, the Wall Street Journal had reported that the problems in Walmart's warehouse automation had "multiplied": boxes too big for the machines, wheeled robots that broke down too often, and new systems squeezed into buildings from the 1980s and 1990s. According to the Journal, as summarized by Supermarket News, electricity at one automated grocery facility had risen to as much as $800,000 a month, from about $250,000 before automation [N8]. Walmart's public answer was blunt:
+The timing was awkward. About three weeks earlier, according to a Supermarket News summary published October 9, the Wall Street Journal had reported that the problems in Walmart's warehouse automation had "multiplied": boxes too big for the machines, wheeled robots that broke down too often, and new systems squeezed into buildings from the 1980s and 1990s. According to the Journal, as summarized by Supermarket News, electricity at one automated grocery facility had risen to as much as $800,000 a month, from about $250,000 before automation [N8]. Walmart's public answer was blunt:
 
 > "New technology is never perfect on day one. If we had waited for perfection, our associates and customers wouldn't be getting access to the benefits they experience today. We're constantly learning and adjusting—that's what innovation in practice looks like." [N8]
 
-The person whose business would live with the result was David Guggina. Nine months earlier, at 40, he had become the youngest chief executive in the history of Walmart U.S., the division that produces about 69% of Walmart's revenue [P3]. Before that, he had spent years running the very program now under criticism: as Walmart's head of supply chain innovation and automation, he managed automation and robotics investments across 270 facilities [P3]. In February he had told investors that Walmart was "investing with confidence in automation" [P4].
+The person whose business would live with the result was David Guggina. Nine months earlier, at 40, he had become the youngest chief executive in the history of Walmart U.S., the division that produces about 69% of Walmart's revenue [P3]. Before that, as Senior Vice President of Innovation and Automation for Walmart U.S. [P1], he had overseen automation and robotics investments across 270 Walmart supply chain facilities [P3], the broader effort of which the Symbotic program is a part. In February he had told investors that Walmart was "investing with confidence in automation" [P4]. *(Quotations from that February 2026 earnings call come from an uncorrected machine transcript; corrections would appear in square brackets.)*
 
 With the $6 billion committed, the question in front of Guggina was no longer whether to automate. It was how to make the largest bet in the program's history pay off: how fast to push it, how much to depend on a single supplier, and how to answer the people, inside and outside the company, who doubted it was working.
 
@@ -40,28 +40,28 @@ The commitment then expanded in steps:
 |---|---|---|
 | 2021 | Agreement amended to cover 25 of Walmart's 42 regional DCs | F2, N4 |
 | 2022 | Agreement restated to cover all 42 regional DCs | F2, N4 |
-| January 2025 | Symbotic buys Walmart's Advanced Systems and Robotics business and agrees to build 400 micro-fulfillment systems for stores | F2 |
+| January 2025 | Symbotic buys Walmart's Advanced Systems and Robotics business and agrees, subject to conditions, to build 400 micro-fulfillment systems for stores | F2 |
 | October 2026 | New Enterprise Master Automation Agreement, about $6 billion initial commitment | F1, N2 |
 
-The 2025 transaction is important. Walmart had spent nearly $1 billion since 2016 trying to automate e-commerce order picking inside stores, and the Journal reported that an earlier system in 20 stores had proved too inefficient [N8]. By selling that robotics business to Symbotic, Walmart moved the store-automation problem onto its supplier, and became an even larger customer in the process. By August 2026, Cohen said Symbotic had begun installing its new micro-fulfillment system, SymMicro, in the back of a Walmart store [N5].
+The 2025 transaction is important. Walmart had spent nearly $1 billion since 2016 trying to automate e-commerce order picking inside stores, and the Journal reported that an earlier system in 20 stores had proved too inefficient [N8]. In effect, by selling that robotics business to Symbotic, Walmart handed the store-automation problem to its supplier and became an even larger customer in the process (this is the case author's reading; neither company describes it that way). By August 2026, Cohen said Symbotic had begun installing its new micro-fulfillment system, SymMicro, in the back of a Walmart store [N5].
 
-By early 2026, the program had reach. Walmart's chief financial officer, John David Rainey, told investors in February that about 60% of Walmart U.S. stores were receiving some freight from automated distribution and about half of e-commerce fulfillment-center volume was automated [P4]. *(Quotations from that call come from an uncorrected machine transcript; bracketed text marks corrections.)*
+By early 2026, the program had reach. Walmart's chief financial officer, John David Rainey, told investors in February that about 60% of Walmart U.S. stores were receiving some freight from automated distribution and about half of e-commerce fulfillment-center volume was automated [P4].
 
 ---
 
 ## The Protagonist
 
-David Guggina did not come up through Walmart's stores. He studied accounting and business management at Purdue, worked briefly in supply chain at General Motors, and ran a canning line at Anheuser-Busch's St. Louis brewery [P3]. In 2007 he joined Amazon, which, he later recalled, "had just 10 fulfillment centers" [P3]. He spent roughly a decade there in operations roles before Walmart recruited him in early 2018 [P3].
+David Guggina did not come up through Walmart's stores. He studied accounting and business management at Purdue, worked briefly in supply chain at General Motors, and ran a canning line at Anheuser-Busch's St. Louis brewery [P3]. In 2007 he joined Amazon, which, he later recalled, "had just 10 fulfillment centers" [P3]. He spent about a decade there in operations roles before Walmart recruited him in early 2018 [P3].
 
 At Walmart he moved from e-commerce into supply chain, where he oversaw automation and robotics across 270 distribution, fulfillment and consolidation facilities and the integration of Sam's Club's supply chain [P3]. Speaking at a Bentonville technology expo in April 2022, he described the goal in terms of the workforce, according to Talk Business & Politics:
 
-> "We are reshaping work for our associates [employees] like in our next generation fulfillment centers that use technology to increase efficiency, reduce friction and allow for faster delivery times to stores." [P1]
+> "We are reshaping work for our associates [employees] like in our next generation fulfillment centers that use technology to increase efficiency, reduce friction and allow for faster delivery times to stores." [P1] *(The bracketed word was inserted by the reporter.)*
 
 He was also explicit that Walmart would rely on outside partners:
 
 > "We are solving some incredibly big problems, and we cannot solve them alone." [P1]
 
-In 2025 he became Walmart U.S.'s chief e-commerce officer. On January 16, 2026, incoming Walmart CEO John Furner named him CEO of Walmart U.S., effective February 1 [P3]. He has never managed a Walmart store, a point a Walton College dean emeritus framed as an advantage rather than a weakness [P3]. Commenting on Walmart's leadership pipeline, Jason Goldberg of Publicis told Talk Business, "Walmart has such a deep bench." [P3]
+In 2025 he became Walmart U.S.'s chief e-commerce officer. On January 16, 2026, incoming Walmart CEO John Furner named him CEO of Walmart U.S., effective February 1 [P3]. He has never managed a Walmart store, a point a Walton College dean emeritus framed as an advantage rather than a weakness [P3]. Talk Business also quoted Jason Goldberg, chief commerce strategy officer at Publicis: "Walmart has such a deep bench." [P3]
 
 In his first earnings call, a few weeks into the job, Guggina described a visit to a Florida distribution center:
 
@@ -93,7 +93,7 @@ Walmart had already told investors it was spending at the top of the cycle. In F
 
 > "For f y '27, we expect capital expenditure levels to be approximately three and a half percent of sales. We're hitting the peak of annual spending levels on supply chain automation and store remodels." [P4]
 
-CEO John Furner told the same call, "The automation of our supply chain is on track, We're gaining market share." [P4] Supply Chain Dive reported Furner's view that supply-chain capital spending would likely peak over the next two years [N5]. Walmart reported about $42 billion in operating cash flow and authorized a $30 billion share buyback, so the spending was well within its means [P4]. The open question was whether the returns would arrive on schedule. Neither Walmart nor Symbotic discloses program-level costs or savings, so outsiders, and students, cannot check the return directly.
+CEO John Furner told the same call, "The automation of our supply chain is on track, We're gaining market share." [P4] Supply Chain Dive reported Furner's view that supply-chain capital spending would likely peak over the next two years [N5]. Walmart reported about $42 billion in operating cash flow and authorized a $30 billion share buyback [P4], figures students can set against the capital-spending guidance. The open question was whether the returns would arrive on schedule. Neither Walmart nor Symbotic discloses program-level costs or savings, so outsiders, and students, cannot check the return directly.
 
 ### 2. Mutual dependence
 
@@ -101,15 +101,15 @@ The deal binds two companies of very different sizes. Symbotic's annual report s
 
 > "Walmart, our largest customer, accounted for approximately 87% of our total revenue in the fiscal year ended September 26, 2026, and for approximately 47% of our $22.3 billion backlog as of September 26, 2026." [F2]
 
-On those figures, Walmart paid Symbotic roughly $2.4 billion in fiscal 2026. Symbotic's revenue grew about 25% that year, and it posted an operating profit of $100 million after a loss the year before [F2]. Walmart's observer seats give it a view inside its supplier's boardroom, and the exclusivity clause limits whom Symbotic may sell to. For Walmart, a supplier this dependent is attentive. It is also a single point of failure: if Symbotic stumbles in delivering 84 systems now in deployment [F2], Walmart's network plan stumbles with it. For Symbotic's other shareholders, the question runs the other way: how much independence does a company keep when one customer funds most of its revenue and sits in its board meetings?
+On those figures, roughly $2.4 billion of Symbotic's fiscal 2026 revenue came from Walmart (our arithmetic). Walmart's share of the backlog (about $10.5 billion) plus the $11.5 billion tied to GreenBox, Symbotic's joint venture with SoftBank affiliates, accounts for about $22 billion of the $22.3 billion total (our arithmetic) [F2]. Symbotic's revenue grew about 25% that year, and it posted an operating profit of $100 million after a loss the year before [F2]. Walmart's observer seats give it a view inside its supplier's boardroom, and the exclusivity clause limits whom Symbotic may sell to. For Walmart, a supplier this dependent has every reason to be attentive. It may also be a single point of failure: if Symbotic stumbles in delivering 84 systems now in deployment [F2], Walmart's network plan stumbles with it. For Symbotic's other shareholders, the question runs the other way: how much independence does a company keep when one customer funds most of its revenue and sits in its board meetings?
 
 ### 3. Partner or build
 
-Walmart's largest rival chose a different route. Amazon has built its own warehouse robotics since 2012 and said in mid-2025 that it had deployed its millionth robot across more than 300 facilities, coordinated by an in-house AI model it says improves robot travel time by 10% [R2]. Guggina spent nearly a decade at Amazon and saw that approach from the inside. Walmart, by contrast, sold its own robotics business to Symbotic in 2025 and now buys automation as a customer [F2]. Partnering spreads development risk and gives Walmart a specialist; building in-house gives control and keeps the know-how. Which model will matter more as automation becomes a basis of retail competition is not settled.
+Walmart's largest rival chose a different route. Amazon has built its own warehouse robotics since 2012 and said in mid-2025 that it had deployed its millionth robot across more than 300 facilities, coordinated by an in-house AI model it says improves robot travel time by 10% [R2]. Guggina spent about a decade at Amazon, in operations roles, while it built that capability [P3]. Walmart, by contrast, sold its own robotics business to Symbotic in 2025 and now buys automation as a customer [F2]. Partnering spreads development risk and gives Walmart a specialist; building in-house gives control and keeps the know-how. Which model will matter more as automation becomes a basis of retail competition is not settled.
 
 ### 4. Old buildings and many vendors
 
-Industry analysts note that large new ("greenfield") buildings drive most automation orders. Rueben Scriven of Interact Analysis said, "As a general rule, the big greenfield projects have a much bigger effect on moving the needle on automation orders and revenue." [R1] Walmart's challenge is largely the opposite: according to the Journal, it is retrofitting robots into existing warehouses built decades ago, using systems from multiple vendors [N8]. The same month as the Journal's report, Walmart opened its fifth new-build "next-generation" fulfillment center in Stockton, California, 900,000 square feet with more than 1,000 jobs, and said its process takes five steps instead of 12 [N8]. The network will run on two models at once for years.
+Industry analysts note that large new ("greenfield") buildings drive most automation orders. Rueben Scriven of Interact Analysis said, "As a general rule, the big greenfield projects have a much bigger effect on moving the needle on automation orders and revenue." [R1] Walmart's challenge is largely the opposite: according to the Journal, it is retrofitting robots into existing warehouses built decades ago, using systems from multiple vendors [N8]. In early October 2026, Walmart opened its fifth next-generation fulfillment center, in Stockton, California, 900,000 square feet with more than 1,000 jobs, and said its process takes five steps instead of 12 [N8]. The network will run on two models at once for years.
 
 ### 5. The workforce
 
@@ -124,9 +124,9 @@ Guggina's 2022 framing was about "reshaping work for our associates" [P1]. Walma
 | Walmart executives | Automation is "on track," improves service, capacity and costs, and justifies peak spending | P4, N2 |
 | Symbotic | A decade-long partnership now "a full end-to-end solution," but one customer is 87% of revenue | N2, F2 |
 | Critical press (WSJ, via Supermarket News) | "Problems have multiplied": breakdowns, ill-fitting boxes, rising energy and maintenance costs | N8 |
-| Industry analysts | Automation demand is growing again (orders +7% in 2025), led by grocery and greenfield projects | R1 |
+| Industry analysts | Automation demand is growing again (2025 orders forecast at +7%); grocery was the strongest segment in 2024; big greenfield projects drive orders | R1 |
 | Competitor (Amazon) | Builds its own robots at scale and claims productivity gains from in-house AI | R2 |
-| Associates | Their work is being "reshaped"; no public data on how many roles change | P1, N8 |
+| Associates | Their work is being reshaped (Guggina in 2022: "reshaping work for our associates"); no public data on how many roles change | P1, N8 |
 
 ---
 
@@ -140,9 +140,9 @@ Guggina had once said that Walmart "cannot solve them alone." In 2026, the compa
 
 ## Discussion Questions
 
-1. Walmart committed about $6 billion three weeks after a major newspaper reported that its automation problems had "multiplied." Was this the right time to deepen the commitment, or should Walmart have waited for the existing rollout to stabilize? What evidence would you want before deciding?
+1. Walmart committed about $6 billion roughly three weeks after a major newspaper reported that its automation problems had "multiplied." Was this the right time to deepen the commitment, or should Walmart have waited for the existing rollout to stabilize? What evidence would you want before deciding?
 2. Symbotic depends on Walmart for about 87% of its revenue, and Walmart depends on Symbotic for the automation of its distribution network. Who holds more power in this relationship? What risks does each side carry, and how do the observer seats and exclusivity clause change them?
 3. Amazon builds its own warehouse robotics; Walmart sold its robotics business to a supplier and buys automation instead. Compare the two models. Which would you choose for Walmart, and why?
-4. Walmart's own statement says new technology "is never perfect on day one." How should a company decide when a technology rollout is "good enough" to scale, and who should make that call?
+4. Walmart's own statement says new technology "is never perfect on day one." How should a company decide when a technology rollout is good enough to scale, and who should make that call?
 5. As CEO of Walmart U.S., what three metrics would you report to Walmart's board and investors to show whether the Symbotic program is working? Which would be hardest to measure, and why?
 6. How should Walmart communicate the automation program to its warehouse associates, and what obligations, if any, does it have to the workers whose jobs change?

@@ -17,8 +17,9 @@ last_updated: "2026-12-15"
 items:
   - claim: "Global warehouse automation market roughly $27B to $46B in 2026"
     document: "Technical Supplement"
-    source_needed: "Primary market-size report (e.g., Interact Analysis, Grand View Research); range came from web search snippets"
-    status: flagged
+    source_needed: "Primary market-size report; range came from web search snippets"
+    status: removed
+    resolution: "Range removed after independent verification (finding F4). Replaced with a figure derived from R3 (MMH, Sept 8, 2026: robotic picking $1.7B = 5% of total, so roughly $34B)."
     date_added: "2026-12-15"
   - claim: "General-knowledge definitions marked (general): ASRS, case vs. each picking, micro-fulfillment, greenfield/brownfield, digital twin, 3PL, capex, DC/FC"
     document: "Technical Supplement"
