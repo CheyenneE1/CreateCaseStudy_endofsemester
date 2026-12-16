@@ -27,7 +27,7 @@ The package has three documents:
 
 | Document | Words | Required range |
 |---|---|---|
-| Additional Sources | about 4,700 | 3,000–5,000 |
+| Additional Sources | about 4,800 | 3,000–5,000 |
 | Main Case | about 2,900 | 1,500–3,000 |
 | Technical Supplement | about 1,470 | 500–1,500 |
 
@@ -41,7 +41,7 @@ The package has three documents:
 
 ## 2. Quality Verification
 
-**Who verified.** Verification was run by a separate AI agent that had not written the documents, as the starter kit recommends. A second and then a third fresh agent checked each round of corrections.
+**Who verified.** Verification was run by a separate AI agent that had not written the documents, as the starter kit recommends. A second, third and fourth fresh agent each checked one round of corrections. The last small round of fixes (wording only) was checked only by the authoring session.
 
 **First pass:**
 
@@ -71,7 +71,7 @@ The package has three documents:
 - The WSJ figures are used "as reported."
 - Reuters and the Fast Company video could not be read and are not cited.
 
-Open items are listed in `verification-debt.yaml` and in the verification pledge.
+Open items are listed in `verification-debt.yaml` and in the open-items table of `VERIFICATION_PLEDGE.md`.
 
 ## 3. Reflection & Learning
 
@@ -81,7 +81,7 @@ Open items are listed in `verification-debt.yaml` and in the verification pledge
 
 **Primary documents settle what news coverage cannot.** Three news articles disagreed about how many distribution centers the deal covered. The Symbotic 8-K settled the question in one read.
 
-**AI is fast at finding and organizing evidence, but it is also confidently wrong in small ways.** Claude's own check of its first draft caught some errors: it had split one quote into two and added a detail ("Dallas") that no source contained. The independent checks caught errors the author had missed, such as describing Guggina's role more strongly than the sources allowed. They also showed that each round of fixes introduced new problems. The second check found 11 new defects created by the first round of corrections, and the third found overstatements in the new methodology note.
+**AI is fast at finding and organizing evidence, but it is also confidently wrong in small ways.** Claude's own check of its first draft caught some errors: it had split one quote into two and added a detail ("Dallas") that no source contained. The independent checks caught errors Claude's own check had missed, such as describing Guggina's role more strongly than the sources allowed. They also showed that each round of fixes introduced new problems. The second check found 11 new defects created by the first round of corrections, and the third found overstatements in the new methodology note.
 
 The lesson I take into my work is that verification has to be a separate step done by someone, or something, other than the author, and that corrections need checking too.
 
@@ -99,7 +99,7 @@ The lesson I take into my work is that verification has to be a separate step do
 
 1. **Setup.** I chose Walmart and the Symbotic initiative (different from my group project company, Dominion Energy) and approved David Guggina as protagonist.
 2. **Sources.** I supplied 10 links (9 became registered sources; the tenth, Walmart's SEC filings index, led to the 8-K); Claude found 9 more to fill gaps (filings, the earnings call, critical coverage, industry and competitor data). Three source assessments were logged, moving from RED to YELLOW.
-3. **Writing.** Claude drafted the Additional Sources, Main Case and Technical Supplement in the order the assignment requires, and I reviewed them.
+3. **Writing.** Claude drafted the Additional Sources, Main Case and Technical Supplement in the order the assignment requires. I am responsible for reviewing them.
 4. **Checking.** Independent agents verified the drafts and then the corrections.
 5. **Finishing.** AI methodology disclaimers were added and PDFs were exported to `exports/`.
 

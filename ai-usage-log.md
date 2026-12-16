@@ -24,6 +24,7 @@ Running record of AI tool usage for the ITEC-617 individual assignment, "Use Age
 - **Ran setup-case (Quickstart Step 5).** Claude wrote case-config.yaml, PROJECT_CONTEXT.md and the date in verification-debt.yaml. Per the assignment PDF, documents.required is set to additional_sources, main_case and supplement only (Teaching Note optional), and word-count targets follow the assignment ranges: Main Case 2,500 (range 1,500 to 3,000), Supplement 1,200 (500 to 1,500), Additional Sources 4,000 (3,000 to 5,000). These override the starter kit defaults. Course: ITEC-617, Kogod, Fall 2026. Session length: 80 minutes (default).
 
 - **Committed and pushed** the setup as commit f80fdd0 ("Configure Walmart/Symbotic case and start AI usage log"). Claude made the local commit; I pushed it with GitHub Desktop. Claude confirmed GitHub's main branch matched the local commit.
+
 ### Where AI helped / where I intervened
 
 - **Helped:** Claude compared my local starter kit files with the current GitHub versions and found that the two quickstarts and STARTER_PROMPT.md in my repo were outdated. I would not have noticed this on my own.
@@ -94,7 +95,38 @@ Running record of AI tool usage for the ITEC-617 individual assignment, "Use Age
   Report: verification-report-2026-12-15.md.
 - **Correction round 1.** Claude fixed the findings and found a sourced replacement for the market size: an MMH/Interact Analysis article (Sept 8, 2026) saying robotic picking was $1.7B, or 5% of the market, in 2025, which implies about $34B. This was registered as R3.
 - **Second independent check.** A second fresh agent checked the corrections. 27 of the 33 findings were fixed, 3 partly fixed and 3 left as author's calls. **The correction round itself introduced 11 new defects**, including a broken summary table in the Source Registry (Claude's edit had overwritten the wrong rows). This matches the kit's warning that fixing findings creates new ones. Report: verification-report-2026-12-15-round2.md.
-- **Correction round 2 and disclaimers.** Claude fixed the new defects and added the classroom AI disclaimer, "About This Case" footers and the methodology note. Adding the disclaimers pushed the Supplement over 1,500 words, so Claude shortened the disclaimer and removed glossary terms that Section 3 already defines. A third independent check of this round found 12 of 13 findings fixed, but 15 new defects (3 major), mostly overclaims in the new methodology note (for example, saying I had reviewed the drafts before I had confirmed it) and stale figures in the draft report. Claude fixed these as well. Report: verification-report-2026-12-15-round3.md.
+- **Correction round 2 and disclaimers.** Claude fixed the new defects and added the classroom AI disclaimer, "About This Case" footers and the methodology note. Adding the disclaimers pushed the Supplement over 1,500 words, so Claude shortened the disclaimer and removed glossary terms that Section 3 already defines. A third independent check of this round found 12 of 13 findings fixed, but 15 new defects (3 major), mostly overclaims in the new methodology note (for example, saying I had reviewed the drafts before I had confirmed it) and stale figures in the draft report. Claude fixed most of these; a fourth independent check reviewed that round and found 8 smaller issues (1 major: a line in the draft report saying I had reviewed the drafts), which Claude then fixed. That last small round was checked only by Claude itself. Reports: verification-report-2026-12-15-round3.md and -round4.md.
+
+- **PDFs exported** to exports/ (Additional Sources, Main Case, Technical Supplement) with headless Microsoft Edge, because pandoc and Python were not installed.
+- **Drafted for my confirmation:** VERIFICATION_PLEDGE.md (factual fields and open items filled in; checkboxes and signature left for me) and the two-page report (submission/ITEC617_Case_Study_Report_DRAFT.md). The Reflection section must be in my own words before I submit.
+
 ### Where AI helped / where I intervened
 
-- *(to be filled in as we work)*
+*(Drafted by Claude from this log; edit to reflect your own view.)*
+
+- **Helped:**
+  - found and read SEC filings and transcripts quickly;
+  - caught contradictions between news sources (42 vs. 25 DCs, North America vs. U.S., the 2023 vs. 2025 sale date);
+  - kept every quote tied to a saved source file.
+- **Where I intervened:**
+  - I chose the company, initiative and protagonist and supplied the first ten source links;
+  - I replaced my two off-topic first sources with Symbotic-specific ones.
+- **Where AI needed correcting:**
+  - an independent agent caught 5 major issues in Claude's drafts, including an overstated description of the protagonist and an unsourced market-size range;
+  - each correction round created new defects that only the next independent check found.
+
+### Closing entry (Session 2)
+
+- **Completed:**
+  - the three required documents (Additional Sources about 4,850 words, Main Case about 2,900, Technical Supplement about 1,470);
+  - four independent verification passes and correction rounds;
+  - AI disclaimers;
+  - PDF exports;
+  - drafts of the verification pledge and the two-page report.
+- **Next (for me):**
+  - review the three documents;
+  - finalize the report's Reflection in my own words and add my name;
+  - tick and sign the pledge;
+  - push the remaining local commits;
+  - make the repository public;
+  - export the report to PDF and submit on Canvas.

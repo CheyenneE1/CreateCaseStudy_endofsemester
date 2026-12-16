@@ -323,12 +323,12 @@ Status key: **Confirmed** (stated in a filing or by two independent sources), **
 
 This case study package was developed using the Agentic AI Case Study Development methodology (starter kit v4.5.0), which combines human research judgment with AI-assisted writing and verification. The process:
 
-1. **Source collection.** The student author chose the company, initiative and protagonist and supplied the first ten source links. The AI assistant (Claude Code) found nine further sources to fill gaps the source assessment identified: Symbotic's 8-K and 10-K, the earnings call, two Talk Business articles on Guggina, critical coverage, two industry reports and a competitor announcement.
+1. **Source collection.** The student author chose the company, initiative and protagonist and supplied the first ten source links. The AI assistant (Claude Code) found nine further sources to fill gaps the source assessment identified: Symbotic's 8-K and 10-K, the earnings call, two Talk Business articles on Guggina, critical coverage, two trade-press articles on industry forecasts and a competitor announcement.
 2. **AI-assisted analysis.** Claude extracted quotations, data points and themes from the sources into notes files in `sources/`, labelling each by tier, independence and processing (verbatim, machine transcript).
 3. **AI-assisted writing.** Claude drafted all three documents. The student author is responsible for reviewing and accepting them.
 4. **Verification.**
    - An independent AI agent that had not written the documents traced 99 quoted spans and about 160 claim-to-citation pairs to the source files, recomputed 9 derived figures, and compared about 40 facts across documents. It found 0 critical, 5 major and about 29 minor issues.
-   - The corrections were then checked by a second independent agent, which found further defects introduced by the correction round. A third independent agent checked the second round of corrections and found more, mostly overstatements in this note; most were then corrected. The verification reports for each round are in the repository; findings left as the author's call are listed below.
+   - The corrections were then checked by a second independent agent, which found further defects introduced by the correction round. A third independent agent checked the second round of corrections and found more, including several overstatements in this note; most were then corrected, and a fourth agent checked that round. The verification reports for each round are in the repository; findings left as the author's call are listed below.
    - Bias: the source mix was reviewed for balance (company, independent, critical and competitor perspectives). Two gaps remain: the critical view rests on one secondhand source (Supermarket News summarizing the Wall Street Journal), and no warehouse worker or associate speaks in the case.
 5. **Open items.** Items still open in `verification-debt.yaml` at completion (see also Section 6, Gaps): earnings-call quotations not checked against Walmart's official transcript; WSJ figures read only through a secondary summary; Stockton opening date inferred; inconsistent tenure figures for Guggina at Amazon; definitions marked "(general)" in the Supplement written from general knowledge.
 
@@ -338,6 +338,7 @@ This case study package was developed using the Agentic AI Case Study Developmen
 - No interviews were conducted with company personnel.
 - Several sources were available only as notes and excerpts; quotations were checked against the saved source files only, not against the original publications.
 - AI-generated analysis may reflect biases in training data.
+- The market-size figure (about $34 billion in 2025) is derived from a trade-press summary of an Interact Analysis report; the report itself was not read.
 - Financial figures and forward-looking statements reflect source material as of December 15, 2026.
 
 ---
