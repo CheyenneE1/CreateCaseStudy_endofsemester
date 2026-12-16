@@ -1,0 +1,81 @@
+# Source Assessment Report (re-run after 4 new sources)
+
+Generated: 2026-12-15 (second run; first run in assess-sources-2026-12-15.log)
+Case: Walmart Inc. — Automating Walmart's Distribution Network with Symbotic
+Assessed by: Claude (Claude Code). The same session registered the sources.
+
+## Source Tier Breakdown (on-topic)
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (in repo) | 2 | N2 Symbotic/Walmart press release (Oct 29, 2026); N4 Walmart "Chain Reaction" post by Joe Metzger (Jul 14, 2021) |
+| T2 — Partial | 3 | N3 Supply Chain Digital (Nov 6, 2026); N5 Supply Chain Dive (Nov 2, 2026); N6 Retail TouchPoints (Nov 16, 2026, duplicate of N2) |
+| T3 — Referenced only | 1 | N7 Reuters (Oct 29, 2026), **could not be read** (bot check) |
+| Off-topic background | 2 | N1 Forbes contributor; O1 DigitalDefynd |
+
+**Substantive, readable, on-topic sources: 4** (N2, N3, N4, N5). N6 repeats N2 and N7 is unread.
+
+## Source Type Distribution (on-topic)
+
+| Type | Count | Notes |
+|------|-------|-------|
+| Primary interviews (protagonist voice) | 0 | No David Guggina material |
+| Financial documents | 0 | No 10-K, earnings call or SEC filing (N5 cites one second-hand) |
+| News coverage | 6 | 5 of 6 cover the same Oct 29, 2026 announcement |
+| Company announcements | 2 | N2, N4 |
+| Industry reports | 0 | |
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Summary |
+|-----------|-------|------|---------|
+| Depth | 1/5 | RED | Still no words from David Guggina. Executive voice is limited to press-release lines (Montgomery, Cohen) and Metzger's 2021 post. |
+| Breadth | 2/5 | RED | Now spans 2017 to 2026 (via N4), but almost everything is about one announcement. No financials, analysts, critics or industry context. |
+| Reliability | 3/5 | YELLOW | Two verbatim company sources; Supply Chain Dive is a staff report citing a filing. Supply Chain Digital has an internal contradiction (42 vs. 25). |
+| Completeness | 2/5 | RED | Enough for a timeline sketch. Not enough for the Main Case (no protagonist, no outcomes, no tension evidence) or the Supplement (no industry data). |
+| **Overall** | **2/5** | **RED** | Improved from 1.25 |
+
+## Source Integrity
+
+| Source | Tier | Independence | Specific interest | Processing |
+|--------|------|--------------|-------------------|------------|
+| N2 Symbotic press release | T1 | COMPANY | Both parties to the deal | VERBATIM |
+| N4 Walmart 2021 post | T1 | COMPANY | Walmart executive on Walmart's site | VERBATIM |
+| N3 Supply Chain Digital | T2 | INDEPENDENT | Trade press; quotes reused from N2 | VERBATIM (excerpts) |
+| N5 Supply Chain Dive | T2 | INDEPENDENT | Staff trade reporter; cites a filing | VERBATIM (excerpts) |
+| N6 Retail TouchPoints | T2 | INDEPENDENT publisher | Rewrite of N2 | n/a |
+| N7 Reuters | T3 | INDEPENDENT | Not readable | n/a |
+
+- Readable independent on-topic sources: 3 of 5 (N3, N5, N6). **independent_share = 60%**, cap: none. But N6 and much of N3 repeat N2, so the effective independent content is mostly N5.
+- **Integrity flags:** N6 duplicates N2. N3 subtitle says 42 DCs vs. 25 in body. N5 corroborates N3's $125M R&D figure via a securities filing.
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| T1 primary with protagonist voice | NOT MET | No David Guggina interview |
+| T1 financial source | NOT MET | No filing or earnings call in the repo |
+| 2+ news/industry from different pubs | MET | Supply Chain Dive (N5), Supply Chain Digital (N3) |
+| Assignment PDF: at least 6 substantive, credible sources | NOT MET | 4 substantive (5 if Reuters text is added) |
+
+## Bias Check
+
+- Company-generated: 2 of 5 readable on-topic (40%), but N3 and N6 mostly restate the company release, so the effective share of company framing is higher.
+- **Bias risk:** MEDIUM-HIGH
+- Missing perspectives: the protagonist; investors/analysts; critics (e.g., the WSJ report on Walmart's difficulty automating DCs); associates/labor; competitors.
+
+## New finding worth investigating
+
+- **25 → 42 → 25:** Walmart's 2021 plan was 25 of 42 RDCs (N4); in May 2022 it expanded to all 42 (N4 editor's note); the October 2026 deal again names 25 U.S. RDCs (N2). The sources do not explain whether 2026 is an added layer on top of the 42-DC program or a change in scope. This needs a filing or independent report before the case states the history.
+- **Capex lead:** N5 reports CEO John Furner said in February 2026 that supply-chain capex would likely peak over the next two years. Worth tracing to the Q4 FY2026 earnings call; it could anchor the financial tension.
+
+## Go / No-Go Recommendation
+
+**RED: Need more sources first (closer than before).**
+
+At least **2 more substantive sources** are needed to reach the PDF's minimum of 6, and they should be the two missing types rather than more coverage of the same announcement:
+
+1. **Protagonist voice (blocking):** a David Guggina interview, e.g., the Be Epic podcast episode 272 (University of Arkansas Walton College, 2024) or the Talk Business "Supply Side" interview (May 2022).
+2. **Financial source (blocking):** Symbotic's 8-K for the October 2026 agreement, Symbotic's FY2026 10-K (customer concentration), or Walmart's Q4 FY2026 earnings call transcript.
+
+Also recommended: the Reuters text (paste or save it), the WSJ report on DC automation struggles (independent critical view), and one industry report on warehouse automation for the Technical Supplement.

@@ -54,6 +54,13 @@ Running record of AI tool usage for the ITEC-617 individual assignment, "Use Age
 - **Gave Claude two Symbotic sources instead:** the Symbotic press release on the expanded agreement (Oct 29, 2026) and a Supply Chain Digital article (Nov 6, 2026). Claude saved the press release in full (T1, company source) and notes on the article (T2), and registered both.
 - **Verification catch:** the Supply Chain Digital article's subtitle says the deal covers 42 distribution centers, but its body and the press release say 25. It also says "North America" where the press release says "U.S.", and adds figures not in the press release ($125M development commitment, board observer rights) that need checking in Symbotic's SEC filings.
 - **Ran the source assessment** (Quickstart Step 6). Result: **RED**. Only 2 on-topic sources; no interview with the protagonist, no financial filing, and only one independent publication. The PDF requires at least 6 substantive sources, so at least 4 more are needed. Report saved as assess-sources-2026-12-15.log.
+- **Gave Claude four more sources:** Retail TouchPoints (Nov 16, 2026), Walmart's 2021 "Chain Reaction" post by Joe Metzger, Reuters (Oct 29, 2026) and Supply Chain Dive (Nov 2, 2026). Claude read three of them and saved the Walmart post in full (T1).
+- **AI limitation:** Claude could not open the Reuters article because Reuters showed a bot check. It registered it as T3 (unread) instead of guessing at the contents.
+- **Verification catches:**
+  - The Retail TouchPoints article is a near-word-for-word rewrite of the Symbotic press release, so it doesn't count as an independent source.
+  - Supply Chain Dive cites a securities filing for the $125M R&D commitment, which corroborates the Supply Chain Digital figure.
+  - The 2021 Walmart post says the plan was 25 of 42 RDCs (expanded to all 42 in 2022), but the 2026 deal again names 25. None of the sources explain why, so this is an open question.
+- **Re-ran the source assessment.** Result: still **RED**, but improved (2/5 from 1.25/5). 4 substantive on-topic sources. Still missing: a David Guggina interview and a financial filing. At least 2 more needed. Report saved as assess-sources-2026-12-15-v2.log.
 
 ### Where AI helped / where I intervened
 

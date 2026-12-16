@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 1 | Full-text source in `sources/` folder |
-| T2 — Partial | 2 | Partial text, search-derived, or paywalled |
-| T3 — Referenced | 1 | Cited but not in repo; unverified |
-| **Total** | **4** | (2 on the Symbotic topic; 2 off-topic background) |
+| T1 — Primary | 2 | Full-text source in `sources/` folder |
+| T2 — Partial | 4 | Partial text, search-derived, or paywalled |
+| T3 — Referenced | 2 | Cited but not in repo; unverified |
+| **Total** | **8** | (6 on the Symbotic topic, of which 1 is a duplicate of the press release and 1 could not be read; 2 off-topic background) |
 
 ### Tier Definitions
 
@@ -69,6 +69,10 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 |---|--------|------|------|-------------|--------|--------------|-------------|
 | N2 | [Walmart and Symbotic Expand Commercial Agreement to Support Supply Chain Transformation](https://www.symbotic.com/news/walmart-and-symbotic-expand-commercial-agreement-to-support-supply-chain-transformation/) (full text: `news/2026-10-29_Symbotic-PR_Walmart-expanded-agreement.md`) | T1 | 2026-10-29 | Symbotic press release (joint with Walmart) | Symbotic Inc. | COMPANY (Symbotic and Walmart) | Expanded agreement: 25 U.S. RDCs, initial commitment of about $6B over several years, BreakPack and SymMicro. Quotes from Rick Cohen (Symbotic CEO) and Rob Montgomery (Walmart EVP, U.S. Supply Chain Ops). VERBATIM. |
 | N3 | [Walmart Expands Symbotic Automation Use In Ecommerce Sites](https://supplychaindigital.com/news/walmart-expands-symbotic-ai-robotics-use-in-e-commerce-sites) (notes: `news/2026-11-06_SupplyChainDigital_Edstrom_Walmart-expands-Symbotic.md`) | T2 | 2026-11-06 | Supply Chain Digital (trade press) | Nick Edstrom | INDEPENDENT (trade press; quotes reused from N2) | Adds $125M development commitment, board observer rights at >50% revenue, Jan 2025 ASR sale to Symbotic, 42-DC 2030 target, cellumation acquisition. **Subtitle says 42 DCs, body says 25** (internal contradiction). New figures need SEC confirmation. |
+| N4 | [Chain Reaction: We're Partnering with Symbotic to Bring High-Tech Automation to Our Supply Chain](https://corporate.walmart.com/news/2021/07/14/chain-reaction-were-partnering-with-symbotic-to-bring-high-tech-automation-to-our-supply-chain) (full text: `news/2021-07-14_Walmart_Metzger_Chain-Reaction-Symbotic.md`) | T1 | 2021-07-14 | Walmart corporate site | Joe Metzger, EVP Supply Chain Ops, Walmart U.S. | COMPANY | Original rollout: testing since 2017 in Brooksville, Fla.; plan for 25 of 42 RDCs; editor's note: expanded to all 42 on May 23, 2022. Walmart's stated rationale (capacity, accuracy, store-ready pallets, associate work). VERBATIM. |
+| N5 | [Walmart commits $6B to up distribution center automation with Symbotic](https://www.supplychaindive.com/news/walmart-commits-6b-to-up-distribution-center-automation-with-symbotic/873356/) (notes: `news/2026-11-02_SupplyChainDive_Garland_Walmart-commits-6B.md`) | T2 | 2026-11-02 | Supply Chain Dive | Max Garland (Lead Reporter) | INDEPENDENT | Confirms N2 terms; cites a securities filing for $125M R&D commitment and purchase scope (U.S. and select Americas markets); Furner (Feb 2026) said supply-chain capex likely to peak within two years; SymMicro store install (Aug 2026). |
+| N6 | [Walmart, Symbotic Expand Automation Capabilities To Distribution Centers](https://www.retailtouchpoints.com/news/walmart-symbotic-expand-automation-capabilities-to-distribution-centers/622084/) (notes: `news/2026-11-16_RetailTouchPoints_Hickey_Walmart-Symbotic-expand.md`) | T2 | 2026-11-16 | Retail TouchPoints | James Hickey | INDEPENDENT publisher, but **rewrite of N2 press release** | No new facts. Duplicate of N2; does not count as a separate substantive source. |
+| N7 | [Walmart commits $6 billion to expand Symbotic deal](https://www.reuters.com/technology/walmart-commits-6-billion-expand-symbotic-deal-2026-10-29/) | T3 | 2026-10-29 (from URL) | Reuters | Unknown | INDEPENDENT (wire service) | **Could not be read:** Reuters showed a bot check (HTTP 401) that Claude cannot pass. Needs the text saved by Shy before it can be used. |
 | N1 | **(Off-topic: Walmart AI and OpenAI, not Symbotic)** [What Does Walmart's Partnership With OpenAI Mean For Retail](https://www.forbes.com/sites/arafatkabir/2025/10/22/what-does-walmarts-partnership-with-openai-mean-for-retail/) (notes: `news/2025-10-22_Forbes_Kabir_Walmart-OpenAI-partnership.md`) | T2 | 2025-10-22 | Forbes (contributor post) | Arafat Kabir | INDEPENDENT (opinion/analysis by a contributor, not staff reporting) | Walmart and OpenAI ChatGPT shopping partnership; analyst quotes (Mizuho's David Bellinger, Optimal Advisory's David Schick); data-sharing tension (author's speculation); associate AI training. Several figures unsourced. Not about Symbotic. |
 
 ---
