@@ -20,7 +20,7 @@ With the $6 billion committed, the question in front of Guggina was no longer wh
 
 ## How Freight Reached Walmart's Stores
 
-Walmart moves most of the goods on its shelves through a network of regional distribution centers, or RDCs. In a 2021 post, the head of Walmart U.S. supply chain operations, Joe Metzger, explained the old process: trucks from suppliers unloaded cases, workers stored them, and workers later pulled them and built pallets for each store's order. Store workers then broke those mixed pallets down and sorted the products by aisle [N4].
+Walmart moves most of the goods on its shelves through a network of regional distribution centers, or RDCs. In a 2021 post, Joe Metzger, then Executive Vice President of Supply Chain Operations for Walmart U.S., explained the old process: products arriving at an RDC were either cross-docked or warehoused, and they were moved and stored by hand. When a store needed them, a worker packed a 53-foot trailer "in a human game of Tetris," and store associates unloaded it manually at the other end [N4].
 
 Automation promised to change both ends of that chain. Metzger described Symbotic's system this way:
 
@@ -61,7 +61,7 @@ He was also explicit that Walmart would rely on outside partners:
 
 > "We are solving some incredibly big problems, and we cannot solve them alone." [P1]
 
-In 2025 he became Walmart U.S.'s chief e-commerce officer. On January 16, 2026, incoming Walmart CEO John Furner named him CEO of Walmart U.S., effective February 1 [P3]. He has never managed a Walmart store, a point a Walton College dean emeritus framed as an advantage rather than a weakness [P3]. A retail strategist at Publicis put the promotion down to depth of talent: "Walmart has such a deep bench." [P3]
+In 2025 he became Walmart U.S.'s chief e-commerce officer. On January 16, 2026, incoming Walmart CEO John Furner named him CEO of Walmart U.S., effective February 1 [P3]. He has never managed a Walmart store, a point a Walton College dean emeritus framed as an advantage rather than a weakness [P3]. Commenting on Walmart's leadership pipeline, Jason Goldberg of Publicis told Talk Business, "Walmart has such a deep bench." [P3]
 
 In his first earnings call, a few weeks into the job, Guggina described a visit to a Florida distribution center:
 
@@ -93,7 +93,7 @@ Walmart had already told investors it was spending at the top of the cycle. In F
 
 > "For f y '27, we expect capital expenditure levels to be approximately three and a half percent of sales. We're hitting the peak of annual spending levels on supply chain automation and store remodels." [P4]
 
-CEO John Furner told the same call, "The automation of our supply chain is on track, We're gaining market share." [P4] Supply Chain Dive reported Furner's view that supply-chain capital spending would likely peak over the next two years [N5]. Walmart reported about $42 billion in operating cash flow and authorized a $30 billion share buyback, so the company could afford the spending [P4]. The open question was whether the returns would arrive on schedule. Neither Walmart nor Symbotic discloses program-level costs or savings, so outsiders, and students, cannot check the return directly.
+CEO John Furner told the same call, "The automation of our supply chain is on track, We're gaining market share." [P4] Supply Chain Dive reported Furner's view that supply-chain capital spending would likely peak over the next two years [N5]. Walmart reported about $42 billion in operating cash flow and authorized a $30 billion share buyback, so the spending was well within its means [P4]. The open question was whether the returns would arrive on schedule. Neither Walmart nor Symbotic discloses program-level costs or savings, so outsiders, and students, cannot check the return directly.
 
 ### 2. Mutual dependence
 
@@ -105,7 +105,7 @@ On those figures, Walmart paid Symbotic roughly $2.4 billion in fiscal 2026. Sym
 
 ### 3. Partner or build
 
-Walmart's largest rival chose a different route. Amazon has built its own warehouse robotics since 2012 and said in mid-2025 that it had deployed its millionth robot across more than 300 facilities, coordinated by an in-house AI model it says improves robot travel time by 10% [R2]. Guggina spent a decade at Amazon and saw that approach from the inside. Walmart, by contrast, sold its own robotics business to Symbotic in 2025 and now buys automation as a customer [F2]. Partnering spreads development risk and gives Walmart a specialist; building in-house gives control and keeps the know-how. Which model will matter more as automation becomes a basis of retail competition is not settled.
+Walmart's largest rival chose a different route. Amazon has built its own warehouse robotics since 2012 and said in mid-2025 that it had deployed its millionth robot across more than 300 facilities, coordinated by an in-house AI model it says improves robot travel time by 10% [R2]. Guggina spent nearly a decade at Amazon and saw that approach from the inside. Walmart, by contrast, sold its own robotics business to Symbotic in 2025 and now buys automation as a customer [F2]. Partnering spreads development risk and gives Walmart a specialist; building in-house gives control and keeps the know-how. Which model will matter more as automation becomes a basis of retail competition is not settled.
 
 ### 4. Old buildings and many vendors
 
@@ -113,7 +113,7 @@ Industry analysts note that large new ("greenfield") buildings drive most automa
 
 ### 5. The workforce
 
-Guggina's 2022 framing was about "reshaping work for our associates" [P1]. Walmart U.S. has about 1.5 million associates [P4], and the Journal reported that Walmart employs more than 140,000 warehouse workers [N8]. Automation changes those jobs, and the Journal reported that the maintenance engineers automated buildings need cost more than typical warehouse workers [N8]. Amazon, for its part, says it has upskilled more than 700,000 employees since 2019 [R2]. Walmart has not published comparable figures for its distribution workforce, so the workforce side of the business case is hard to judge from outside.
+Guggina's 2022 framing was about "reshaping work for our associates" [P1]. Walmart U.S. has about 1.5 million associates [P4], and the Journal reported that Walmart employs more than 140,000 warehouse workers [N8]. Automation changes those jobs, and the Journal reported that the maintenance engineers automated buildings need cost more than typical warehouse workers [N8]. Amazon, for its part, says it has upskilled more than 700,000 employees since 2019 and that its newest robotic fulfillment center, in Shreveport, Louisiana, needs 30% more employees in reliability, maintenance and engineering roles [R2]. Walmart has not published comparable figures for its distribution workforce, so the workforce side of the business case is hard to judge from outside.
 
 ---
 
