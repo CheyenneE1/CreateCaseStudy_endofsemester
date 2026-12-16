@@ -12,7 +12,7 @@
 
 ## 1. Case Study Quality
 
-The case, *Walmart: The $6 Billion Bet on Robots*, is centered on David Guggina, who became CEO of Walmart U.S. in February 2026 after overseeing automation and robotics investments across 270 Walmart supply chain facilities. It opens on October 29, 2026. That day Walmart committed about $6 billion to new Symbotic automation, roughly three weeks after the Wall Street Journal reported that the problems in Walmart's warehouse automation had "multiplied."
+The case, *Walmart: The $6 Billion Bet on Robots*, is centered on David Guggina, who became CEO of Walmart U.S. in February 2026 after overseeing automation and robotics investments across 270 Walmart supply chain facilities. It opens on October 29, 2026. That day Walmart committed about $6 billion to new Symbotic automation, about three weeks after a Supermarket News summary (October 9) of a Wall Street Journal report that the problems in Walmart's warehouse automation had "multiplied."
 
 The case gives concrete numbers from filings and company statements:
 
@@ -27,11 +27,11 @@ The package has three documents:
 
 | Document | Words | Required range |
 |---|---|---|
-| Additional Sources | about 4,060 | 3,000–5,000 |
-| Main Case | about 2,750 | 1,500–3,000 |
-| Technical Supplement | about 1,410 | 500–1,500 |
+| Additional Sources | about 4,700 | 3,000–5,000 |
+| Main Case | about 2,900 | 1,500–3,000 |
+| Technical Supplement | about 1,470 | 500–1,500 |
 
-**Sources.** The package draws on 13 substantive sources, including two Symbotic SEC filings (8-K and 10-K), the Walmart–Symbotic press release, Walmart's 2021 announcement, Walmart's February 2026 earnings call, two Talk Business articles on Guggina, independent trade press, two Interact Analysis market reports, and Amazon's robotics announcement.
+**Sources.** The package draws on 13 substantive sources, including two Symbotic SEC filings (8-K and 10-K), the Walmart–Symbotic press release, Walmart's 2021 announcement, Walmart's February 2026 earnings call, two Talk Business articles on Guggina, independent trade press, two trade-press summaries of Interact Analysis market reports, and Amazon's robotics announcement.
 
 **Weaknesses I am aware of:**
 
@@ -41,7 +41,7 @@ The package has three documents:
 
 ## 2. Quality Verification
 
-**Who verified.** Verification was run by a separate AI agent that had not written the documents, as the starter kit recommends. A second fresh agent then checked the corrections.
+**Who verified.** Verification was run by a separate AI agent that had not written the documents, as the starter kit recommends. A second and then a third fresh agent checked each round of corrections.
 
 **First pass:**
 
@@ -81,13 +81,9 @@ Open items are listed in `verification-debt.yaml` and in the verification pledge
 
 **Primary documents settle what news coverage cannot.** Three news articles disagreed about how many distribution centers the deal covered. The Symbotic 8-K settled the question in one read.
 
-**AI is fast at finding and organizing evidence, but it is also confidently wrong in small ways.** These errors were caught only because a separate check looked for them:
+**AI is fast at finding and organizing evidence, but it is also confidently wrong in small ways.** Claude's own check of its first draft caught some errors: it had split one quote into two and added a detail ("Dallas") that no source contained. The independent checks caught errors the author had missed, such as describing Guggina's role more strongly than the sources allowed. They also showed that each round of fixes introduced new problems. The second check found 11 new defects created by the first round of corrections, and the third found overstatements in the new methodology note.
 
-- It split one quote into two.
-- It added a detail ("Dallas") that no source contained.
-- It described Guggina's role more strongly than the sources allowed.
-
-The lesson I take into my work is that verification has to be a separate step done by someone, or something, other than the author.
+The lesson I take into my work is that verification has to be a separate step done by someone, or something, other than the author, and that corrections need checking too.
 
 **AI also has hard limits.** It could not watch a video, it was blocked by a bot check, and it could not open a paywalled article. In each case the right move was to record the gap honestly rather than fill it from memory.
 

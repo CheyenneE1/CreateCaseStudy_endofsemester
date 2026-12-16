@@ -31,4 +31,4 @@
 ## Usefulness for the case
 
 - Gives a sourced, if derived, market size for the Technical Supplement.
-- Newer applications grow fastest: robotic bin picking at a 36% CAGR and trailer unloading at 64% (2026 to 2030), while palletizing's share falls.
+- Newer applications are forecast to grow fastest. The article says: "During the forecast period, robotic bin picking is projected to grow at a 36% CAGR from 2026 to 2030, while robotic trailer unloading is forecast to grow at 64% CAGR over the same period."

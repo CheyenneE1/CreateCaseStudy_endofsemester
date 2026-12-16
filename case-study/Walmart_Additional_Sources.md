@@ -2,7 +2,7 @@
 
 ## Additional Sources: Evidence File, Bibliography and Timeline
 
-> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (starter kit v4.5.0). All quotes and data points have been sourced from publicly available materials listed in the Additional Sources document. Quotations from Walmart's February 2026 earnings call come from an uncorrected machine transcript and are marked as such; figures attributed to the Wall Street Journal come from a secondary summary and are presented as reported. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management. It does not represent the views of Walmart, Symbotic or any individual mentioned.
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (starter kit v4.5.0). Quotes and data points come from the publicly available materials listed in Section 2 of this document; a few figures are our own arithmetic from those sources, and a few definitions in the Supplement, marked "(general)", come from general knowledge. Quotations from Walmart's February 2026 earnings call come from an uncorrected machine transcript and are marked as such; figures attributed to the Wall Street Journal come from a secondary summary and are presented as reported. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management. It does not represent the views of Walmart, Symbotic or any individual mentioned.
 
 *Companion to the case "Walmart: The $6 Billion Bet on Robots" (ITEC-617, Kogod School of Business, Fall 2026)*
 
@@ -103,7 +103,7 @@ Tier T3 · Not read (blocked by an automated-access check). Not cited.
 
 **R1. Roberto Michel, "Interact Analysis bumps up its warehouse automation market forecast," Modern Materials Handling, January 13, 2026.**
 https://www.mmh.com/article/interact_analysis_bumps_up_its_warehouse_automation_market_forecast/Technology
-Tier T2 · Independent publication reporting an analyst firm's forecast.
+Tier T2 · Independent publication; the analyst firm (Interact Analysis) is interested, since forecasts are its product.
 Market growth rates for warehouse automation (order intake forecast at +7% for 2025 and +6% for 2026), the split between grocery (growing) and parcel (shrinking), tariff-driven price increases, and the importance of greenfield projects.
 
 **R2. Amazon, "Amazon launches a new AI foundation model to power its robotic fleet and deploys its 1 millionth robot," About Amazon, circa July 1, 2025.**
@@ -323,20 +323,20 @@ Status key: **Confirmed** (stated in a filing or by two independent sources), **
 
 This case study package was developed using the Agentic AI Case Study Development methodology (starter kit v4.5.0), which combines human research judgment with AI-assisted writing and verification. The process:
 
-1. **Source collection.** The student author chose the company, initiative and protagonist and supplied the first ten source links. The AI assistant (Claude Code) found nine further sources to fill gaps the source assessment identified: Symbotic's 8-K and 10-K, the earnings call, critical coverage, industry reports and a competitor announcement.
+1. **Source collection.** The student author chose the company, initiative and protagonist and supplied the first ten source links. The AI assistant (Claude Code) found nine further sources to fill gaps the source assessment identified: Symbotic's 8-K and 10-K, the earnings call, two Talk Business articles on Guggina, critical coverage, two industry reports and a competitor announcement.
 2. **AI-assisted analysis.** Claude extracted quotations, data points and themes from the sources into notes files in `sources/`, labelling each by tier, independence and processing (verbatim, machine transcript).
-3. **AI-assisted writing.** Claude drafted all three documents; the author reviewed them.
+3. **AI-assisted writing.** Claude drafted all three documents. The student author is responsible for reviewing and accepting them.
 4. **Verification.**
    - An independent AI agent that had not written the documents traced 99 quoted spans and about 160 claim-to-citation pairs to the source files, recomputed 9 derived figures, and compared about 40 facts across documents. It found 0 critical, 5 major and about 29 minor issues.
-   - The corrections were then checked by a second independent agent, which found further defects introduced by the correction round; these were corrected in turn.
-   - Bias: the source mix was reviewed for balance (company, independent, critical and competitor perspectives).
-5. **Open items.** Verification debt is tracked in `verification-debt.yaml`. Items still open at completion: earnings-call quotations not checked against Walmart's official transcript; WSJ figures read only through a secondary summary; Stockton opening date inferred; inconsistent tenure figures for Guggina at Amazon; definitions marked "(general)" in the Supplement written from general knowledge.
+   - The corrections were then checked by a second independent agent, which found further defects introduced by the correction round. A third independent agent checked the second round of corrections and found more, mostly overstatements in this note; most were then corrected. The verification reports for each round are in the repository; findings left as the author's call are listed below.
+   - Bias: the source mix was reviewed for balance (company, independent, critical and competitor perspectives). Two gaps remain: the critical view rests on one secondhand source (Supermarket News summarizing the Wall Street Journal), and no warehouse worker or associate speaks in the case.
+5. **Open items.** Items still open in `verification-debt.yaml` at completion (see also Section 6, Gaps): earnings-call quotations not checked against Walmart's official transcript; WSJ figures read only through a secondary summary; Stockton opening date inferred; inconsistent tenure figures for Guggina at Amazon; definitions marked "(general)" in the Supplement written from general knowledge.
 
 ### Limitations
 
 - Primary sources are limited to publicly available materials.
 - No interviews were conducted with company personnel.
-- Several sources were available only as notes and excerpts; quotations were checked against those excerpts, not against every original publication.
+- Several sources were available only as notes and excerpts; quotations were checked against the saved source files only, not against the original publications.
 - AI-generated analysis may reflect biases in training data.
 - Financial figures and forward-looking statements reflect source material as of December 15, 2026.
 

@@ -94,7 +94,6 @@ Amazon's data point on software is notable: it says its DeepFleet AI model impro
 | Cross-docking | Moving inbound goods directly to outbound trucks with little or no storage [N4] |
 | DC / FC | Distribution center (ships to stores) / fulfillment center (ships to customers) (general) |
 | Enterprise Master Automation Agreement | The October 29, 2026 Walmart–Symbotic contract [F1] |
-| Greenfield / brownfield | New-build vs. retrofit automation projects (general; R1) |
 | Observer right | Right to send non-voting observers to a company's board meetings [F1] |
 | Order intake | Value of new orders received by automation suppliers in a period [R1] |
 | SymMicro | Symbotic's store-based micro-fulfillment system [N2, N5] |

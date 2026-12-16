@@ -24,7 +24,6 @@ Running record of AI tool usage for the ITEC-617 individual assignment, "Use Age
 - **Ran setup-case (Quickstart Step 5).** Claude wrote case-config.yaml, PROJECT_CONTEXT.md and the date in verification-debt.yaml. Per the assignment PDF, documents.required is set to additional_sources, main_case and supplement only (Teaching Note optional), and word-count targets follow the assignment ranges: Main Case 2,500 (range 1,500 to 3,000), Supplement 1,200 (500 to 1,500), Additional Sources 4,000 (3,000 to 5,000). These override the starter kit defaults. Course: ITEC-617, Kogod, Fall 2026. Session length: 80 minutes (default).
 
 - **Committed and pushed** the setup as commit f80fdd0 ("Configure Walmart/Symbotic case and start AI usage log"). Claude made the local commit; I pushed it with GitHub Desktop. Claude confirmed GitHub's main branch matched the local commit.
-
 ### Where AI helped / where I intervened
 
 - **Helped:** Claude compared my local starter kit files with the current GitHub versions and found that the two quickstarts and STARTER_PROMPT.md in my repo were outdated. I would not have noticed this on my own.
@@ -86,6 +85,16 @@ Running record of AI tool usage for the ITEC-617 individual assignment, "Use Age
 - **Self-check catch on the Additional Sources draft:** before going on, Claude traced every quotation back to the source files. It found that it had split one LinkedIn quote into two pieces and had added a detail ("Dallas") to a timeline row that no source supports. It also found that the Stockton opening date and the WSJ date were inferred, not stated. It fixed all four.
 - **Claude drafted the Main Case** (about 2,600 words) and the **Technical Supplement** (about 1,400 words). Self-check catches on the Main Case: the description of Walmart's old distribution process went beyond what the 2021 Walmart post says, and Rob Montgomery's title was loosely described. Both were corrected against the sources. Claude also found that the Talk Business profile is internally inconsistent about how long Guggina was at Amazon, and logged it as verification debt.
 - **Verification debt logged:** 6 items (market size range, general-knowledge definitions, earnings-call quotes from an ASR transcript, WSJ figures via a secondary source, the Stockton date, and Guggina's Amazon tenure).
+- **Independent verification, first pass.** A separate AI agent that had not written the documents checked them against the sources. It traced 99 quoted spans (94 exact; 2 real misquotes), about 160 claim-citation pairs, 9 derived figures (all correct) and about 40 cross-document facts. It found 0 critical, 5 major and about 29 minor issues. The major ones were:
+  - a phrase in quotation marks that was not the CFO's exact words;
+  - an opening sentence overstating Guggina's role ("running the very program now under criticism");
+  - the Supplement implying Stockton is a Symbotic site;
+  - a misattributed Alert Innovation sale date;
+  - an unsourced market-size range ($27B to $46B).
+  Report: verification-report-2026-12-15.md.
+- **Correction round 1.** Claude fixed the findings and found a sourced replacement for the market size: an MMH/Interact Analysis article (Sept 8, 2026) saying robotic picking was $1.7B, or 5% of the market, in 2025, which implies about $34B. This was registered as R3.
+- **Second independent check.** A second fresh agent checked the corrections. 27 of the 33 findings were fixed, 3 partly fixed and 3 left as author's calls. **The correction round itself introduced 11 new defects**, including a broken summary table in the Source Registry (Claude's edit had overwritten the wrong rows). This matches the kit's warning that fixing findings creates new ones. Report: verification-report-2026-12-15-round2.md.
+- **Correction round 2 and disclaimers.** Claude fixed the new defects and added the classroom AI disclaimer, "About This Case" footers and the methodology note. Adding the disclaimers pushed the Supplement over 1,500 words, so Claude shortened the disclaimer and removed glossary terms that Section 3 already defines. A third independent check of this round found 12 of 13 findings fixed, but 15 new defects (3 major), mostly overclaims in the new methodology note (for example, saying I had reviewed the drafts before I had confirmed it) and stale figures in the draft report. Claude fixed these as well. Report: verification-report-2026-12-15-round3.md.
 ### Where AI helped / where I intervened
 
 - *(to be filled in as we work)*
