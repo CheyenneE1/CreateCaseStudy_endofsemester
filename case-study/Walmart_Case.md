@@ -1,5 +1,7 @@
 # Walmart: The $6 Billion Bet on Robots
 
+> **AI-Assisted Case Study**: Developed with AI assistance (Agentic AI Case Study Development Starter Kit v4.5.0) from the public sources listed in the Additional Sources document, which also describes the methodology, verification and open items. For classroom discussion only; not an endorsement or an illustration of effective or ineffective management, and not the views of Walmart, Symbotic or anyone named.
+
 *A case study prepared for ITEC-617 Information and Technology, Kogod School of Business, American University, Fall 2026. The case is based entirely on public sources, listed in the companion Additional Sources document. It was written for class discussion, not to illustrate effective or ineffective management. Source codes in brackets (for example [F1]) refer to that document.*
 
 ---
@@ -12,7 +14,7 @@ The timing was awkward. About three weeks earlier, according to a Supermarket Ne
 
 > "New technology is never perfect on day one. If we had waited for perfection, our associates and customers wouldn't be getting access to the benefits they experience today. We're constantly learning and adjusting—that's what innovation in practice looks like." [N8]
 
-The person whose business would live with the result was David Guggina. Nine months earlier, at 40, he had become the youngest chief executive in the history of Walmart U.S., the division that produces about 69% of Walmart's revenue [P3]. Before that, as Senior Vice President of Innovation and Automation for Walmart U.S. [P1], he had overseen automation and robotics investments across 270 Walmart supply chain facilities [P3], the broader effort of which the Symbotic program is a part. In February he had told investors that Walmart was "investing with confidence in automation" [P4]. *(Quotations from that February 2026 earnings call come from an uncorrected machine transcript; corrections would appear in square brackets.)*
+The person whose business would live with the result was David Guggina. Nine months earlier, at 40, he had become the youngest chief executive in the history of Walmart U.S., the division that produces about 69% of Walmart's revenue [P3]. Earlier, in supply chain roles that included Senior Vice President of Innovation and Automation for Walmart U.S. [P1], he had overseen automation and robotics investments across 270 Walmart supply chain facilities [P3], the broader effort of which the Symbotic program is a part. In February he had told investors that Walmart was "investing with confidence in automation" [P4]. *(Quotations from that February 2026 earnings call come from an uncorrected machine transcript; corrections would appear in square brackets.)*
 
 With the $6 billion committed, the question in front of Guggina was no longer whether to automate. It was how to make the largest bet in the program's history pay off: how fast to push it, how much to depend on a single supplier, and how to answer the people, inside and outside the company, who doubted it was working.
 
@@ -101,11 +103,11 @@ The deal binds two companies of very different sizes. Symbotic's annual report s
 
 > "Walmart, our largest customer, accounted for approximately 87% of our total revenue in the fiscal year ended September 26, 2026, and for approximately 47% of our $22.3 billion backlog as of September 26, 2026." [F2]
 
-On those figures, roughly $2.4 billion of Symbotic's fiscal 2026 revenue came from Walmart (our arithmetic). Walmart's share of the backlog (about $10.5 billion) plus the $11.5 billion tied to GreenBox, Symbotic's joint venture with SoftBank affiliates, accounts for about $22 billion of the $22.3 billion total (our arithmetic) [F2]. Symbotic's revenue grew about 25% that year, and it posted an operating profit of $100 million after a loss the year before [F2]. Walmart's observer seats give it a view inside its supplier's boardroom, and the exclusivity clause limits whom Symbotic may sell to. For Walmart, a supplier this dependent has every reason to be attentive. It may also be a single point of failure: if Symbotic stumbles in delivering 84 systems now in deployment [F2], Walmart's network plan stumbles with it. For Symbotic's other shareholders, the question runs the other way: how much independence does a company keep when one customer funds most of its revenue and sits in its board meetings?
+On those figures, roughly $2.4 billion of Symbotic's fiscal 2026 revenue came from Walmart (our arithmetic). Walmart's share of the backlog (about $10.5 billion) plus the $11.5 billion tied to GreenBox, Symbotic's joint venture with SoftBank affiliates, accounts for about $22 billion of the $22.3 billion total (our arithmetic, assuming the two do not overlap) [F2]. Symbotic's revenue grew about 25% that year, and it posted an operating profit of $100 million after a loss the year before [F2]. Walmart's observer seats give it a view inside its supplier's boardroom, and the exclusivity clause limits whom Symbotic may sell to. For Walmart, the open question is whether a supplier this dependent is an advantage or a single point of failure: if Symbotic stumbles in delivering 84 systems now in deployment [F2], Walmart's network plan stumbles with it. For Symbotic's other shareholders, the question runs the other way: how much independence does a company keep when one customer funds most of its revenue and sits in its board meetings?
 
 ### 3. Partner or build
 
-Walmart's largest rival chose a different route. Amazon has built its own warehouse robotics since 2012 and said in mid-2025 that it had deployed its millionth robot across more than 300 facilities, coordinated by an in-house AI model it says improves robot travel time by 10% [R2]. Guggina spent about a decade at Amazon, in operations roles, while it built that capability [P3]. Walmart, by contrast, sold its own robotics business to Symbotic in 2025 and now buys automation as a customer [F2]. Partnering spreads development risk and gives Walmart a specialist; building in-house gives control and keeps the know-how. Which model will matter more as automation becomes a basis of retail competition is not settled.
+Walmart's largest rival chose a different route. Amazon has built its own warehouse robotics since 2012 and said in mid-2025 that it had deployed its millionth robot across more than 300 facilities, coordinated by an in-house AI model it says improves robot travel time by 10% [R2]. Guggina spent about a decade at Amazon, in operations roles, while it built that capability [P3, R2]. Walmart, by contrast, sold its own robotics business to Symbotic in 2025 and now buys automation as a customer [F2]. Partnering spreads development risk and gives Walmart a specialist; building in-house gives control and keeps the know-how. Which model will matter more as automation becomes a basis of retail competition is not settled.
 
 ### 4. Old buildings and many vendors
 
@@ -124,7 +126,7 @@ Guggina's 2022 framing was about "reshaping work for our associates" [P1]. Walma
 | Walmart executives | Automation is "on track," improves service, capacity and costs, and justifies peak spending | P4, N2 |
 | Symbotic | A decade-long partnership now "a full end-to-end solution," but one customer is 87% of revenue | N2, F2 |
 | Critical press (WSJ, via Supermarket News) | "Problems have multiplied": breakdowns, ill-fitting boxes, rising energy and maintenance costs | N8 |
-| Industry analysts | Automation demand is growing again (2025 orders forecast at +7%); grocery was the strongest segment in 2024; big greenfield projects drive orders | R1 |
+| Industry analysts | Automation demand is growing again (2025 orders forecast at +7%); in 2024 grocery grew about 20% while parcel fell; big greenfield projects drive orders | R1 |
 | Competitor (Amazon) | Builds its own robots at scale and claims productivity gains from in-house AI | R2 |
 | Associates | Their work is being reshaped (Guggina in 2022: "reshaping work for our associates"); no public data on how many roles change | P1, N8 |
 
@@ -146,3 +148,13 @@ Guggina had once said that Walmart "cannot solve them alone." In 2026, the compa
 4. Walmart's own statement says new technology "is never perfect on day one." How should a company decide when a technology rollout is good enough to scale, and who should make that call?
 5. As CEO of Walmart U.S., what three metrics would you report to Walmart's board and investors to show whether the Symbotic program is working? Which would be hardest to measure, and why?
 6. How should Walmart communicate the automation program to its warehouse associates, and what obligations, if any, does it have to the workers whose jobs change?
+
+---
+
+### About This Case
+
+- **Prepared for**: ITEC-617 Information and Technology, Kogod School of Business, American University, Fall 2026
+- **Methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
+- **AI tools used**: Claude Code (Claude desktop app) and its built-in browser
+- **Source verification**: quotes and figures traced to dated sources by independent AI verification agents; see the verification reports in the repository for what was checked and what remains open
+- **Date completed**: December 15, 2026

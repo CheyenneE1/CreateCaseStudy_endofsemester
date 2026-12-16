@@ -29,4 +29,4 @@
 ## Usefulness for the case
 
 - Industry economics for the Technical Supplement: growth rates, the grocery-vs-parcel split, tariff-driven price inflation, and the greenfield-vs-brownfield distinction (relevant because Walmart is retrofitting existing DCs).
-- **Market size in dollars is not given here.** Third-party market-size estimates found by web search varied widely (roughly $27B to $46B for 2026, depending on definitions), so the case should avoid a single market-size number unless a primary report is added.
+- **Market size in dollars is not given here.** Third-party market-size estimates found by web search varied widely (roughly $27B to $46B for 2026, depending on definitions), so the case should avoid a single market-size number unless a primary report is added. *(Update: the Supplement now uses a figure derived from R3 instead.)*

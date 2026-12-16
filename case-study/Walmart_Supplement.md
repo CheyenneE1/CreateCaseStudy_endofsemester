@@ -2,7 +2,9 @@
 
 ## Technical Supplement: Warehouse Automation Economics, Competitors and Concepts
 
-*Companion to the main case. Source codes in brackets refer to the Additional Sources document. Definitions marked "(general)" are standard industry usage written from general knowledge rather than from a case source; they are logged for verification.*
+> **AI-Assisted Case Study**: Developed with AI assistance (Agentic AI Case Study Development Starter Kit v4.5.0) from the public sources listed in the Additional Sources document, which also describes the methodology, verification and open items. For classroom discussion only; not an endorsement or an illustration of effective or ineffective management, and not the views of Walmart, Symbotic or anyone named.
+
+*Companion to the main case. Source codes in brackets refer to the Additional Sources document. Definitions marked "(general)" are standard industry usage written from general knowledge, not from a case source. Terms defined in Section 3 are not repeated in the glossary.*
 
 ---
 
@@ -10,9 +12,9 @@
 
 ### Market size and growth
 
-Warehouse automation covers the machines and software that store, move, pick and pack goods inside distribution and fulfillment centers. The market is large but hard to size, because research firms define it differently. Interact Analysis reported that robotic picking alone was a $1.7 billion market in 2025 and made up 5% of the total warehouse automation market [R3]. That implies a total of roughly $34 billion in 2025 (our arithmetic; the 5% is rounded, so treat it as an order of magnitude). Interact Analysis expects robotic picking to reach $4.6 billion, or 10% of the market, by 2030 [R3].
+Warehouse automation covers the machines and software that store, move, pick and pack goods inside distribution and fulfillment centers. The market is large but hard to size. Interact Analysis, a market research firm, reported that robotic picking alone was a $1.7 billion market in 2025 and made up 5% of the total warehouse automation market [R3]. That implies a total of roughly $34 billion in 2025 (our arithmetic; the 5% is rounded, so treat it as an order of magnitude). Interact Analysis expects robotic picking to reach $4.6 billion, or 10% of the market, by 2030 [R3].
 
-Interact Analysis, a market research firm, reported in January 2026 [R1]:
+Interact Analysis also reported in January 2026 [R1]:
 
 | Measure | Figure |
 |---|---|
@@ -23,7 +25,7 @@ Interact Analysis, a market research firm, reported in January 2026 [R1]:
 | 2025 U.S. order intake | +12%, of which about 6 points reflect price increases tied to steel tariffs |
 | 2026 global order intake (forecast) | +6% |
 
-Two points matter for Walmart. First, grocery, a large part of Walmart's business, was the strongest segment while parcel (the e-commerce boom segment) contracted. Second, part of recent U.S. growth is price, not volume: equipment is getting more expensive, which raises the cost of every system Walmart buys.
+Two points matter for Walmart: grocery, a large part of its business, was growing while parcel shrank, and part of recent U.S. growth is price, not volume, which raises the cost of every system Walmart buys.
 
 ### Where the money comes from
 
@@ -67,7 +69,7 @@ Amazon's data point on software is notable: it says its DeepFleet AI model impro
 
 **Case picking vs. each picking.** Case picking moves whole cartons; each picking handles individual items, which is far harder for robots because items vary in shape and packaging (general). Symbotic's BreakPack product is aimed at each picking [N2].
 
-**Micro-fulfillment.** A small automated system, often in the back of a store, that picks online grocery and general-merchandise orders close to the customer (general). Symbotic's SymMicro grew out of the store-based system Walmart developed through Alert Innovation [N8], which Symbotic acquired as part of Walmart's Advanced Systems and Robotics business in January 2025 [F2]. Supermarket News dates the Alert Innovation sale to 2023, which conflicts with the 10-K.
+**Micro-fulfillment.** A small automated system, often in the back of a store, that picks online grocery and general-merchandise orders close to the customer (general). Symbotic's SymMicro grew out of the store system Walmart developed through Alert Innovation [N8]. Symbotic bought Walmart's Advanced Systems and Robotics business in January 2025 [F2]; that this included Alert Innovation is our inference, and Supermarket News dates the sale to 2023 [N8].
 
 **Ambient vs. temperature-controlled.** Ambient areas hold goods that need no refrigeration. The 2026 agreement covers ambient areas only [F1]; chilled and frozen goods are outside its scope.
 
@@ -87,17 +89,22 @@ Amazon's data point on software is notable: it says its DeepFleet AI model impro
 | 8-K | SEC filing a U.S. public company must make to report a material event, such as a major contract [F1] |
 | 10-K | Annual report filed with the SEC, including audited financial statements and risk factors [F2] |
 | A&R MAA | Amended and Restated Master Automation Agreement (Walmart and Symbotic, 2022) [F2] |
-| Ambient | Storage at room temperature, without refrigeration [F1] |
-| ASRS | Automated storage and retrieval system (general) |
-| Backlog | Signed orders not yet delivered or recognized as revenue [F2] |
 | BreakPack | Symbotic's each-picking product [N2] |
 | Capex | Capital expenditure; spending on long-lived assets such as buildings and equipment (general) |
 | Cross-docking | Moving inbound goods directly to outbound trucks with little or no storage [N4] |
 | DC / FC | Distribution center (ships to stores) / fulfillment center (ships to customers) (general) |
-| Each picking | Picking individual items rather than whole cases (general) |
 | Enterprise Master Automation Agreement | The October 29, 2026 Walmart–Symbotic contract [F1] |
 | Greenfield / brownfield | New-build vs. retrofit automation projects (general; R1) |
 | Observer right | Right to send non-voting observers to a company's board meetings [F1] |
 | Order intake | Value of new orders received by automation suppliers in a period [R1] |
-| RDC | Regional distribution center [N4] |
 | SymMicro | Symbotic's store-based micro-fulfillment system [N2, N5] |
+
+---
+
+### About This Case
+
+- **Prepared for**: ITEC-617 Information and Technology, Kogod School of Business, American University, Fall 2026
+- **Methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
+- **AI tools used**: Claude Code (Claude desktop app) and its built-in browser
+- **Source verification**: quotes and figures traced to dated sources by independent AI verification agents; see the verification reports in the repository for what was checked and what remains open
+- **Date completed**: December 15, 2026

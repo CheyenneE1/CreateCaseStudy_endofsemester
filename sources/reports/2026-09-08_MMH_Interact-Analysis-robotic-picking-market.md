@@ -6,7 +6,7 @@
 - **Accessed:** December 15, 2026
 - **Found by:** Claude (to replace an unsourced market-size range flagged by the independent verifier)
 - **Tier:** T2 (notes and short excerpts; full text not stored because this repository will be made public)
-- **Independence:** INDEPENDENT trade publication reporting an analyst firm's report (Interact Analysis, "Robotic Picking 2026"). The underlying report was not read.
+- **Independence:** INDEPENDENT publication; the analyst firm is INTERESTED (forecasts are its product). Reports the firm's report (Interact Analysis, "Robotic Picking 2026"). The underlying report was not read.
 - **Processing:** VERBATIM for excerpts
 
 ## Key data (as reported)
@@ -31,4 +31,4 @@
 ## Usefulness for the case
 
 - Gives a sourced, if derived, market size for the Technical Supplement.
-- Each-picking (Symbotic's BreakPack) is the hard, fast-growing part of the market.
+- Newer applications grow fastest: robotic bin picking at a 36% CAGR and trailer unloading at 64% (2026 to 2030), while palletizing's share falls.

@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T2 — Partial | 11 | Partial text, search-derived, or paywalled |
-| T2 — Partial | 10 | Partial text, search-derived, or paywalled |
+| T1 — Primary | 4 | Full-text source (or verbatim filing excerpts) in `sources/` folder (F1, F2, N2, N4) |
+| T2 — Partial | 11 | Partial text, search-derived, or paywalled (P1, P3, P4, N1, N3, N5, N6, N8, R1, R2, R3) |
+| T3 — Referenced | 3 | Cited but not in repo; unverified (P2, N7, O1) |
 | **Total** | **18** | (16 on the Symbotic topic or its industry, of which 13 are substantive and readable; 1 duplicates the press release; 2 are unread (Reuters, Fast Company video); 2 off-topic background) |
-| **Total** | **17** | (15 on the Symbotic topic, of which 12 are substantive and readable; 1 duplicates the press release; 2 are unread (Reuters, Fast Company video); 2 off-topic background) |
 
 ### Tier Definitions
 
@@ -88,7 +88,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publisher | Independence | Local File | Key Data |
 |---|--------|------|------|-----------|--------------|------------|----------|
-| R1 | [Interact Analysis bumps up its warehouse automation market forecast](https://www.mmh.com/article/interact_analysis_bumps_up_its_warehouse_automation_market_forecast/Technology) (Roberto Michel) | T2 | 2026-01-13 | Modern Materials Handling, reporting Interact Analysis | INDEPENDENT publication; Interact Analysis sells research | `reports/2026-01-13_MMH_Interact-Analysis-warehouse-automation-forecast.md` | 2024 revenue +1%; grocery +~20%, parcel -~15%; 2025 orders +7%; U.S. 2025 orders +12% (6 pts price/tariffs); 2026 orders +6%; greenfield projects drive the market. |
+| R1 | [Interact Analysis bumps up its warehouse automation market forecast](https://www.mmh.com/article/interact_analysis_bumps_up_its_warehouse_automation_market_forecast/Technology) (Roberto Michel) | T2 | 2026-01-13 | Modern Materials Handling, reporting Interact Analysis | INDEPENDENT publication; Interact Analysis sells research | `reports/2026-01-13_MMH_Interact-Analysis-warehouse-automation-forecast.md` | 2024 revenue +1%; grocery +~20%, parcel -~15%; 2025 orders forecast +7%; U.S. 2025 orders +12% (6 pts price/tariffs); 2026 orders +6%; greenfield projects drive the market. |
 | R2 | [Amazon launches a new AI foundation model to power its robotic fleet and deploys its 1 millionth robot](https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model) | T2 | ~2025-07-01 (TechCrunch coverage date) | Amazon | COMPANY (competitor) | `reports/2025-07_Amazon_million-robots-DeepFleet.md` | 1M robots across 300+ facilities; robotics since 2012; DeepFleet improves fleet travel time 10%; 700K+ employees upskilled since 2019; Shreveport next-gen FC needs 30% more maintenance/engineering staff. |
 | R3 | [Robotic picking market to reach $4.6 billion in 2030](https://www.mmh.com/article/robotic_picking_market_to_reach_4.6_billion_in_2030/Technology) | T2 | 2026-09-08 | Modern Materials Handling (reporting Interact Analysis) | INDEPENDENT publication; analyst firm is INTERESTED | `reports/2026-09-08_MMH_Interact-Analysis-robotic-picking-market.md` | Robotic picking $1.7B in 2025 (5% of total warehouse automation market, implying roughly $34B total, our arithmetic); $4.6B by 2030. Added after the independent verifier flagged an unsourced market-size range. |
 

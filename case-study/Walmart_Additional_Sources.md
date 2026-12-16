@@ -2,6 +2,8 @@
 
 ## Additional Sources: Evidence File, Bibliography and Timeline
 
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (starter kit v4.5.0). All quotes and data points have been sourced from publicly available materials listed in the Additional Sources document. Quotations from Walmart's February 2026 earnings call come from an uncorrected machine transcript and are marked as such; figures attributed to the Wall Street Journal come from a secondary summary and are presented as reported. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management. It does not represent the views of Walmart, Symbotic or any individual mentioned.
+
 *Companion to the case "Walmart: The $6 Billion Bet on Robots" (ITEC-617, Kogod School of Business, Fall 2026)*
 
 ---
@@ -102,7 +104,7 @@ Tier T3 · Not read (blocked by an automated-access check). Not cited.
 **R1. Roberto Michel, "Interact Analysis bumps up its warehouse automation market forecast," Modern Materials Handling, January 13, 2026.**
 https://www.mmh.com/article/interact_analysis_bumps_up_its_warehouse_automation_market_forecast/Technology
 Tier T2 · Independent publication reporting an analyst firm's forecast.
-Market growth rates for warehouse automation (order intake +7% in 2025, +6% forecast for 2026), the split between grocery (growing) and parcel (shrinking), tariff-driven price increases, and the importance of greenfield projects.
+Market growth rates for warehouse automation (order intake forecast at +7% for 2025 and +6% for 2026), the split between grocery (growing) and parcel (shrinking), tariff-driven price increases, and the importance of greenfield projects.
 
 **R2. Amazon, "Amazon launches a new AI foundation model to power its robotic fleet and deploys its 1 millionth robot," About Amazon, circa July 1, 2025.**
 https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model
@@ -111,8 +113,9 @@ Amazon's claims about the scale of its in-house robotics: one million robots acr
 
 **R3. MMH Staff, "Robotic picking market to reach $4.6 billion in 2030," Modern Materials Handling, September 8, 2026.**
 https://www.mmh.com/article/robotic_picking_market_to_reach_4.6_billion_in_2030/Technology
-Tier T2 · Independent publication reporting an analyst firm's report (Interact Analysis, "Robotic Picking 2026").
+Tier T2 · Independent publication; the analyst firm (Interact Analysis, "Robotic Picking 2026") is interested, since forecasts are its product.
 Robotic picking was a $1.7 billion market in 2025 and 5% of the total warehouse automation market, which implies a total of roughly $34 billion (our arithmetic). It is forecast to reach $4.6 billion, or 10% of the market, by 2030. Used for market size in the Technical Supplement.
+
 ### 2.6 Background sources not cited in the case
 
 **N1.** Arafat Kabir, "What Does Walmart's Partnership With OpenAI Mean For Retail," Forbes (contributor), October 22, 2025. https://www.forbes.com/sites/arafatkabir/2025/10/22/what-does-walmarts-partnership-with-openai-mean-for-retail/ About Walmart's AI shopping partnership, not supply chain automation. Several figures in it are unsourced.
@@ -313,3 +316,36 @@ Status key: **Confirmed** (stated in a filing or by two independent sources), **
 4. **The "specified company."** Symbotic is barred from selling to an unnamed company. The case should not guess which one.
 5. **Walmart's equity stake in Symbotic.** The filings tie Walmart's board recommendation right to holding more than 5% of Symbotic's equity but, in the passages read, do not state the size of the current stake.
 6. **Earnings-call wording.** P4 quotations come from a machine transcript; they should be checked against Walmart's corrected transcript or webcast before publication.
+
+---
+
+## 7. AI Development Methodology Note
+
+This case study package was developed using the Agentic AI Case Study Development methodology (starter kit v4.5.0), which combines human research judgment with AI-assisted writing and verification. The process:
+
+1. **Source collection.** The student author chose the company, initiative and protagonist and supplied the first ten source links. The AI assistant (Claude Code) found nine further sources to fill gaps the source assessment identified: Symbotic's 8-K and 10-K, the earnings call, critical coverage, industry reports and a competitor announcement.
+2. **AI-assisted analysis.** Claude extracted quotations, data points and themes from the sources into notes files in `sources/`, labelling each by tier, independence and processing (verbatim, machine transcript).
+3. **AI-assisted writing.** Claude drafted all three documents; the author reviewed them.
+4. **Verification.**
+   - An independent AI agent that had not written the documents traced 99 quoted spans and about 160 claim-to-citation pairs to the source files, recomputed 9 derived figures, and compared about 40 facts across documents. It found 0 critical, 5 major and about 29 minor issues.
+   - The corrections were then checked by a second independent agent, which found further defects introduced by the correction round; these were corrected in turn.
+   - Bias: the source mix was reviewed for balance (company, independent, critical and competitor perspectives).
+5. **Open items.** Verification debt is tracked in `verification-debt.yaml`. Items still open at completion: earnings-call quotations not checked against Walmart's official transcript; WSJ figures read only through a secondary summary; Stockton opening date inferred; inconsistent tenure figures for Guggina at Amazon; definitions marked "(general)" in the Supplement written from general knowledge.
+
+### Limitations
+
+- Primary sources are limited to publicly available materials.
+- No interviews were conducted with company personnel.
+- Several sources were available only as notes and excerpts; quotations were checked against those excerpts, not against every original publication.
+- AI-generated analysis may reflect biases in training data.
+- Financial figures and forward-looking statements reflect source material as of December 15, 2026.
+
+---
+
+### About This Case
+
+- **Prepared for**: ITEC-617 Information and Technology, Kogod School of Business, American University, Fall 2026
+- **Methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
+- **AI tools used**: Claude Code (Claude desktop app) and its built-in browser
+- **Source verification**: quotes and figures traced to dated sources by independent AI verification agents; see the verification reports in the repository for what was checked and what remains open
+- **Date completed**: December 15, 2026
