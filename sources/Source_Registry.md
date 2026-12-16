@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 2 | Full-text source in `sources/` folder |
-| T2 — Partial | 4 | Partial text, search-derived, or paywalled |
-| T3 — Referenced | 2 | Cited but not in repo; unverified |
-| **Total** | **8** | (6 on the Symbotic topic, of which 1 is a duplicate of the press release and 1 could not be read; 2 off-topic background) |
+| T1 — Primary | 3 | Full-text source in `sources/` folder |
+| T2 — Partial | 5 | Partial text, search-derived, or paywalled |
+| T3 — Referenced | 3 | Cited but not in repo; unverified |
+| **Total** | **11** | (9 on the Symbotic topic, of which 6 are substantive and readable; 1 duplicates the press release; 2 are unread (Reuters, Fast Company video); 2 off-topic background) |
 
 ### Tier Definitions
 
@@ -53,6 +53,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Speakers | Independence | Local File | Key Content |
 |---|--------|------|------|----------|--------------|------------|-------------|
+| P1 | [The Supply Side: Supply chain innovation key to better customer service](https://talkbusiness.net/2022/05/the-supply-side-supply-chain-innovation-key-to-better-customer-service/) (Talk Business & Politics, Kim Souza) | T2 | 2022-05-21 (talk on 2022-04-26) | **David Guggina** (then SVP Innovation & Automation, Walmart U.S.); Scott Donahue | INDEPENDENT (journalist reporting a public talk) | `transcripts/2022-05-21_TalkBusiness_Souza_Guggina-supply-chain-innovation.md` | Protagonist quotes on automation ("we cannot solve them alone"), Mobius digital twin, goal of a fully automated supply chain. Does not name Symbotic. Reporter's rendering, not an official transcript. |
+| P2 | [How Walmart is rewriting what retail can be](https://www.fastcompany.com/video/91608772/how-walmart-is-rewriting-what-retail-can-be) (Fast Company video) | T3 | 2026-09-16 | **David Guggina** (Walmart U.S. CEO) | INDEPENDENT host | `transcripts/2026-09-16_FastCompany_Guggina-video_PENDING-TRANSCRIPT.md` | **Not usable yet:** video only, no transcript; Claude cannot watch video. Needs Shy's transcript or timestamped quotes. |
 
 ---
 
@@ -60,6 +62,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Type | Independence | Local File | Key Data |
 |---|--------|------|------|------|--------------|------------|----------|
+| F1 | [Symbotic Inc. Form 8-K: Enterprise Master Automation Agreement with Walmart](https://www.sec.gov/Archives/edgar/data/1837240/000119312526437874/d182210d8k.htm) | T1 | 2026-10-29 | SEC Form 8-K (Item 1.01) | COMPANY (Symbotic; legally required disclosure) | `financial/2026-10-29_Symbotic_8-K_Walmart-Enterprise-Master-Automation-Agreement.md` | ~$6B initial additional commitment (not reducible without mutual consent); $125M R&D (DPA); U.S. + select Americas markets; backlog up to $6.92B; **in addition to** the May 2022 and Jan 2025 agreements; board recommendation right (>5% equity) and two observers (>50% of revenue); restriction on selling to a "specified company"; termination terms. VERBATIM. |
 
 ---
 

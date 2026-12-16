@@ -49,3 +49,5 @@ Though very few Walmart customers will ever see into our warehouses, they'll sti
 ## Open question this raises
 
 The 2021 plan was 25 of 42 RDCs, expanded to all 42 in 2022. The October 2026 agreement again names **25** U.S. RDCs. Is 2026 a new layer of capability (BreakPack, e-commerce inventory) on top of the 42-DC program, or a sign the original program was scaled back? The sources so far do not say. This needs an answer before the case describes the program's history.
+
+**Update (2026-12-15):** Symbotic's 8-K of October 29, 2026 (F1) states that the new commitment is "in addition to" the purchase commitments under the May 23, 2022 agreement and the January 27, 2025 agreement. So the 2026 deal adds to the 42-DC program rather than replacing it. The "25 U.S. regional distribution centers" figure appears only in the press release, not in the 8-K.

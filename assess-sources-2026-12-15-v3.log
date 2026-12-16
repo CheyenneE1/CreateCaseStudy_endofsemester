@@ -1,0 +1,59 @@
+# Source Assessment Report (third run)
+
+Generated: 2026-12-15 (earlier runs: assess-sources-2026-12-15.log, assess-sources-2026-12-15-v2.log)
+Case: Walmart Inc. — Automating Walmart's Distribution Network with Symbotic
+Assessed by: Claude (Claude Code). The same session registered the sources and found two of them (F1, P1).
+
+## Substantive, readable, on-topic sources: 6
+
+| # | Source | Tier | Type | Independence |
+|---|--------|------|------|--------------|
+| F1 | Symbotic 8-K, Oct 29, 2026 | T1 | Financial filing | COMPANY |
+| N2 | Symbotic/Walmart press release, Oct 29, 2026 | T1 | Company announcement | COMPANY |
+| N4 | Walmart "Chain Reaction" post (Joe Metzger), Jul 14, 2021 | T1 | Company announcement | COMPANY |
+| P1 | Talk Business, Guggina talk, May 21, 2022 | T2 | Protagonist voice (reported) | INDEPENDENT |
+| N5 | Supply Chain Dive, Nov 2, 2026 | T2 | News | INDEPENDENT |
+| N3 | Supply Chain Digital, Nov 6, 2026 | T2 | News | INDEPENDENT |
+
+Not counted: N6 Retail TouchPoints (duplicate of N2); N7 Reuters (unread, bot check); P2 Fast Company video (no transcript); N1 Forbes and O1 DigitalDefynd (off-topic).
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Summary |
+|-----------|-------|------|---------|
+| Depth | 3/5 | YELLOW | Protagonist voice now present (P1), but it is a 2022 reported talk that does not name Symbotic. Deal terms are deep (F1). |
+| Breadth | 3/5 | YELLOW | Filing, company, protagonist and trade press; 2017 to 2026 covered. Missing analyst/critical view and industry context. |
+| Reliability | 4/5 | GREEN | Three verbatim T1 sources including an SEC filing. F1 confirmed the $125M and observer-right claims and resolved the 25 vs. 42 question. |
+| Completeness | 3/5 | YELLOW | Enough for Additional Sources and a first Main Case draft. Technical Supplement still lacks industry economics and competitive data. |
+| **Overall** | **3.25/5** | **YELLOW** | |
+
+## Source Integrity
+
+- Independent share: 3 of 6 = **50%**, cap: none.
+- Verbatim-quotable protagonist source: none. P1 quotes are a reporter's rendering of a live talk; quote them as "Guggina said, according to Talk Business."
+- Integrity flags resolved by F1: $125M R&D (confirmed), board observers (confirmed), "North America" (explained: U.S. and select Americas markets), 25 vs. 42 (2026 deal is in addition to the 2022 and 2025 agreements).
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| Primary with protagonist voice | PARTLY MET | P1 (T2, reported quotes, 2022). P2 would fix this once a transcript exists. |
+| T1 financial source | MET | F1 Symbotic 8-K |
+| 2+ news/industry from different pubs | MET | Supply Chain Dive, Supply Chain Digital |
+| Assignment PDF: at least 6 substantive, credible sources | **MET (6)** | No margin: if any one is disqualified, the count drops below 6 |
+
+## Bias Check
+
+- Company-generated: 3 of 6 (50%). **Bias risk:** MEDIUM.
+- Missing perspectives: critics (WSJ report on Walmart's DC automation difficulties), investors/analysts (Symbotic customer concentration), associates/labor, competitors (Amazon, Target).
+
+## Go / No-Go Recommendation
+
+**YELLOW: Can proceed with caution.**
+
+The set now meets the PDF's minimum of 6 and is strong on deal facts. It is acceptable to start the Additional Sources document. Before the Main Case and Technical Supplement, add:
+
+1. **A recent Guggina source with usable text** (transcript or timestamped quotes from the Fast Company video, P2).
+2. **One independent critical or analyst view** (the WSJ report on DC automation struggles, or analyst coverage of Symbotic's dependence on Walmart; the Reuters text would also help).
+3. **One industry report** on warehouse automation (market size, adoption, competitors) for the Technical Supplement.
+4. Optional: Walmart's FY2026 10-K or Q4 FY2026 earnings call for capex figures (Furner's "peak within two years" comment).

@@ -61,6 +61,17 @@ Running record of AI tool usage for the ITEC-617 individual assignment, "Use Age
   - Supply Chain Dive cites a securities filing for the $125M R&D commitment, which corroborates the Supply Chain Digital figure.
   - The 2021 Walmart post says the plan was 25 of 42 RDCs (expanded to all 42 in 2022), but the 2026 deal again names 25. None of the sources explain why, so this is an open question.
 - **Re-ran the source assessment.** Result: still **RED**, but improved (2/5 from 1.25/5). 4 substantive on-topic sources. Still missing: a David Guggina interview and a financial filing. At least 2 more needed. Report saved as assess-sources-2026-12-15-v2.log.
+- **Gave Claude two more links:** a Fast Company video of David Guggina (Sept 16, 2026) and Walmart's SEC filings index page.
+- **AI limitations:**
+  - Claude can't watch video and the Fast Company page has no transcript, so it registered the video as "pending transcript." I need to supply a transcript or timestamped quotes.
+  - Walmart's filings page is a list of filings, not one filing. Claude instead found the specific filing on the deal: Symbotic's Form 8-K of Oct 29, 2026, on SEC EDGAR. It saved the full Item 1.01 text (T1).
+  - The Be Epic podcast page Claude had recommended no longer exists (redirect and 404), so Claude substituted a Talk Business article (May 2022) quoting Guggina's April 2022 talk on automation.
+- **Verification payoff from the 8-K:**
+  - It confirmed the $125M R&D commitment and the board observer rights reported by the trade press.
+  - It explained "North America": the deal covers the U.S. and select markets in the Americas.
+  - It resolved the 25 vs. 42 question: the 2026 commitment is in addition to the 2022 (all 42 RDCs) and 2025 agreements.
+  - It showed that the "25 distribution centers" figure appears only in the press release, not the filing.
+- **Re-ran the source assessment.** Result: **YELLOW** (3.25/5). Six substantive sources, the PDF minimum. OK to start the Additional Sources document. A recent Guggina transcript, an independent critical view and an industry report are still needed before the Main Case and Technical Supplement. Report saved as assess-sources-2026-12-15-v3.log.
 
 ### Where AI helped / where I intervened
 
