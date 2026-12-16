@@ -14,4 +14,34 @@
 #     status: unverified
 #     date_added: "2026-02-23"
 last_updated: "2026-12-15"
-items: []
+items:
+  - claim: "Global warehouse automation market roughly $27B to $46B in 2026"
+    document: "Technical Supplement"
+    source_needed: "Primary market-size report (e.g., Interact Analysis, Grand View Research); range came from web search snippets"
+    status: flagged
+    date_added: "2026-12-15"
+  - claim: "General-knowledge definitions marked (general): ASRS, case vs. each picking, micro-fulfillment, greenfield/brownfield, digital twin, 3PL, capex, DC/FC"
+    document: "Technical Supplement"
+    source_needed: "Industry glossary (e.g., MHI) if the instructor wants every definition sourced; low risk"
+    status: unverified
+    date_added: "2026-12-15"
+  - claim: "Earnings-call quotations from Rainey, Furner and Guggina (Feb 19, 2026)"
+    document: "Main Case; Additional Sources"
+    source_needed: "Walmart's corrected transcript or webcast (Motley Fool ASR transcript used; Walmart PDF returned 403)"
+    status: flagged
+    date_added: "2026-12-15"
+  - claim: "WSJ figures: 140,000+ warehouse workers; electricity up to $800K/month vs. $250K; nearly $1B on store e-commerce automation; 20-store system too inefficient"
+    document: "Main Case; Additional Sources"
+    source_needed: "Wall Street Journal article itself (paywalled); currently via Supermarket News summary, presented as reported"
+    status: flagged
+    date_added: "2026-12-15"
+  - claim: "Stockton FC opened October 8, 2026"
+    document: "Additional Sources (timeline)"
+    source_needed: "Walmart press release on Stockton opening; date inferred from Supermarket News 'the day after'"
+    status: unverified
+    date_added: "2026-12-15"
+  - claim: "Guggina at Amazon 'just under a decade' vs. 2007 to early 2018 (about 10.5 years)"
+    document: "Main Case"
+    source_needed: "Guggina's official Walmart bio; Talk Business figures are internally inconsistent. Case says 'nearly a decade'"
+    status: flagged
+    date_added: "2026-12-15"

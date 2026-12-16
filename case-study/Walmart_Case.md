@@ -79,7 +79,7 @@ Symbotic's filing with the Securities and Exchange Commission sets out what Walm
 - **Governance.** As long as Walmart owns more than 5% of Symbotic, it may recommend one independent director. As long as Walmart supplies more than half of Symbotic's revenue, it may place two non-voting observers in Symbotic's board meetings [F1].
 - **Exclusivity.** Symbotic is restricted from selling to "a specified company," which the filing does not name [F1].
 
-Walmart's supply chain chief, Rob Montgomery, summarized the purpose:
+Rob Montgomery, Executive Vice President of Walmart U.S. Supply Chain Operations, summarized the purpose:
 
 > "Our work with Symbotic over the years, including this expanded agreement, helps us improve service, grow capacity, simplify work for our associates and lower costs." [N2]
 

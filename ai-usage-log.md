@@ -74,6 +74,18 @@ Running record of AI tool usage for the ITEC-617 individual assignment, "Use Age
 - **Re-ran the source assessment.** Result: **YELLOW** (3.25/5). Six substantive sources, the PDF minimum. OK to start the Additional Sources document. A recent Guggina transcript, an independent critical view and an industry report are still needed before the Main Case and Technical Supplement. Report saved as assess-sources-2026-12-15-v3.log.
 - **Started the Additional Sources document** (Step 2.3, first in the PDF's writing order) after I said yes. Claude proposed a six-part outline mapped to the PDF's four requirements: overview, annotated bibliography, key quotes by theme, data points table, timeline, and gaps. The target is about 3,600 words, within the 3,000 to 5,000 range. Waiting for my approval before drafting.
 
+- **Asked Claude to "complete the assignment."** I asked for the required steps only (Additional Sources, Main Case, Technical Supplement, verification, PDF exports), treating the outline as approved, and said I would review the drafts.
+- **Claude filled the remaining source gaps** with six more sources: Symbotic's FY2026 10-K (filing, T1 excerpts), Walmart's Q4 FY2026 earnings call (machine transcript via The Motley Fool), Supermarket News's summary of the Wall Street Journal report on Walmart's automation problems, a Modern Materials Handling article on Interact Analysis's market forecast, Amazon's million-robot announcement, and a January 2026 Talk Business profile of David Guggina.
+- **AI limitations and catches in this round:**
+  - Walmart's corrected earnings-call transcript returned "Access Denied," so Claude used the Motley Fool transcript and labelled it ASR. That transcript misspells Guggina as "Dave Gagina" and mislabels some speakers.
+  - The Wall Street Journal article is paywalled; its figures are used only "as reported" by Supermarket News.
+  - Supermarket News dates the Alert Innovation sale to 2023, but Symbotic's 10-K says January 2025. Claude used the filing date.
+  - Web-search market-size estimates ranged from about $27B to $46B, so Claude did not pick one number and flagged the range for verification.
+  - Claude noted that the Amazon source does not mention Kiva, so it did not state Kiva in the case even though it is general knowledge.
+- **Claude drafted the Additional Sources document** (about 4,000 words) from the approved outline.
+- **Self-check catch on the Additional Sources draft:** before going on, Claude traced every quotation back to the source files. It found that it had split one LinkedIn quote into two pieces and had added a detail ("Dallas") to a timeline row that no source supports. It also found that the Stockton opening date and the WSJ date were inferred, not stated. It fixed all four.
+- **Claude drafted the Main Case** (about 2,600 words) and the **Technical Supplement** (about 1,400 words). Self-check catches on the Main Case: the description of Walmart's old distribution process went beyond what the 2021 Walmart post says, and Rob Montgomery's title was loosely described. Both were corrected against the sources. Claude also found that the Talk Business profile is internally inconsistent about how long Guggina was at Amazon, and logged it as verification debt.
+- **Verification debt logged:** 6 items (market size range, general-knowledge definitions, earnings-call quotes from an ASR transcript, WSJ figures via a secondary source, the Stockton date, and Guggina's Amazon tenure).
 ### Where AI helped / where I intervened
 
 - *(to be filled in as we work)*
