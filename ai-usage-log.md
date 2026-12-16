@@ -131,3 +131,8 @@ Running record of AI tool usage for the ITEC-617 individual assignment, "Use Age
   - make the repository public;
   - export the report to PDF and submit on Canvas.
 - **Saved for tomorrow (Dec 15, 2026, about 11:20 PM ET):** at my request, Claude committed and pushed all work to GitHub so I can pick up from the "Next (for me)" list above. The repository is still private, and nothing has been submitted.
+
+## Session 3: 2026-12-16 (Claude Code)
+
+- I decided to keep the Main Case opening as is; the Main Case is final, and its PDF in exports/ matches the current text.
+- Claude tightened the draft two-page report to about 1,000 words, added my name, and rendered it as a two-page PDF (submission/ITEC617_Case_Study_Report_DRAFT.pdf) for me to rewrite the Reflection section in my own words.
