@@ -8,7 +8,7 @@
 **Author(s)**: [YOUR NAME], with AI assistance (Claude Code)
 **Date of last `/verify-all`-equivalent run**: December 15, 2026 (four independent agent passes: an initial full check, then one check of each correction round; see `verification-report-2026-12-15*.md`). No pass has been fully clean; remaining items are listed below.
 **That run was against a frozen package** (no edits during the check): ☐ yes
-**Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made
+**Corrections since that run were re-verified by someone who did not make them**: ☐x yes ☐ none made
 **Template version**: 4.5.0
 
 ## The pledge
@@ -81,4 +81,5 @@ the result.
 - [ ] Latest quality reports (`verification-report-2026-12-15.md` and rounds 2 to 4)
 - [ ] Source Registry (`sources/Source_Registry.md`)
 
-**Signature**: ______________________________________
+**Signature**: Cheyenne Etemadi 
+
