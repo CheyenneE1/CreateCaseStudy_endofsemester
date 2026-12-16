@@ -72,6 +72,7 @@ Running record of AI tool usage for the ITEC-617 individual assignment, "Use Age
   - It resolved the 25 vs. 42 question: the 2026 commitment is in addition to the 2022 (all 42 RDCs) and 2025 agreements.
   - It showed that the "25 distribution centers" figure appears only in the press release, not the filing.
 - **Re-ran the source assessment.** Result: **YELLOW** (3.25/5). Six substantive sources, the PDF minimum. OK to start the Additional Sources document. A recent Guggina transcript, an independent critical view and an industry report are still needed before the Main Case and Technical Supplement. Report saved as assess-sources-2026-12-15-v3.log.
+- **Started the Additional Sources document** (Step 2.3, first in the PDF's writing order) after I said yes. Claude proposed a six-part outline mapped to the PDF's four requirements: overview, annotated bibliography, key quotes by theme, data points table, timeline, and gaps. The target is about 3,600 words, within the 3,000 to 5,000 range. Waiting for my approval before drafting.
 
 ### Where AI helped / where I intervened
 
